@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.git/
+.gitignore
+.env
+backend/.env
+backend/aqua_norm.db
+*.db
+storage/
+backend/storage/
+node_modules/
+samples/
+*.md
+!README.md

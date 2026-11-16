@@ -1,0 +1,729 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="485.7624pt" viewBox="0 0 864 485.7624" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-15T21:13:41.387879</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 485.7624 
+L 864 485.7624 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 24.96 14.400071 
+L 39.36 14.400071 
+Q 42.24 14.400071 42.24 17.280085 
+L 42.24 38.40019 
+Q 42.24 41.280204 39.36 41.280204 
+L 24.96 41.280204 
+Q 22.08 41.280204 22.08 38.40019 
+L 22.08 17.280085 
+Q 22.08 14.400071 24.96 14.400071 
+z
+" clip-path="url(#pf248032e90)" style="fill: #8a5a00"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 23.04 57.600285 
+L 183.36 57.600285 
+Q 187.2 57.600285 187.2 61.440304 
+L 187.2 144.960716 
+Q 187.2 148.800735 183.36 148.800735 
+L 23.04 148.800735 
+Q 19.2 148.800735 19.2 144.960716 
+L 19.2 61.440304 
+Q 19.2 57.600285 23.04 57.600285 
+z
+" clip-path="url(#pf248032e90)" style="fill: #eef0f2; stroke: #0b2545; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 229.44 57.600285 
+L 389.76 57.600285 
+Q 393.6 57.600285 393.6 61.440304 
+L 393.6 144.960716 
+Q 393.6 148.800735 389.76 148.800735 
+L 229.44 148.800735 
+Q 225.6 148.800735 225.6 144.960716 
+L 225.6 61.440304 
+Q 225.6 57.600285 229.44 57.600285 
+z
+" clip-path="url(#pf248032e90)" style="fill: #eef5f9; stroke: #0b6fa4; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 435.84 57.600285 
+L 596.16 57.600285 
+Q 600 57.600285 600 61.440304 
+L 600 144.960716 
+Q 600 148.800735 596.16 148.800735 
+L 435.84 148.800735 
+Q 432 148.800735 432 144.960716 
+L 432 61.440304 
+Q 432 57.600285 435.84 57.600285 
+z
+" clip-path="url(#pf248032e90)" style="fill: #f4f2f7; stroke: #5b4b8a; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 642.24 57.600285 
+L 802.56 57.600285 
+Q 806.4 57.600285 806.4 61.440304 
+L 806.4 144.960716 
+Q 806.4 148.800735 802.56 148.800735 
+L 642.24 148.800735 
+Q 638.4 148.800735 638.4 144.960716 
+L 638.4 61.440304 
+Q 638.4 57.600285 642.24 57.600285 
+z
+" clip-path="url(#pf248032e90)" style="fill: #f4f2f7; stroke: #5b4b8a; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 23.04 168.00083 
+L 183.36 168.00083 
+Q 187.2 168.00083 187.2 171.840849 
+L 187.2 255.361262 
+Q 187.2 259.201281 183.36 259.201281 
+L 23.04 259.201281 
+Q 19.2 259.201281 19.2 255.361262 
+L 19.2 171.840849 
+Q 19.2 168.00083 23.04 168.00083 
+z
+" clip-path="url(#pf248032e90)" style="fill: #eef6f7; stroke: #0e7c86; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 229.44 168.00083 
+L 389.76 168.00083 
+Q 393.6 168.00083 393.6 171.840849 
+L 393.6 255.361262 
+Q 393.6 259.201281 389.76 259.201281 
+L 229.44 259.201281 
+Q 225.6 259.201281 225.6 255.361262 
+L 225.6 171.840849 
+Q 225.6 168.00083 229.44 168.00083 
+z
+" clip-path="url(#pf248032e90)" style="fill: #eff3f6; stroke: #1f4e79; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 435.84 168.00083 
+L 596.16 168.00083 
+Q 600 168.00083 600 171.840849 
+L 600 255.361262 
+Q 600 259.201281 596.16 259.201281 
+L 435.84 259.201281 
+Q 432 259.201281 432 255.361262 
+L 432 171.840849 
+Q 432 168.00083 435.84 168.00083 
+z
+" clip-path="url(#pf248032e90)" style="fill: #eff3f6; stroke: #1f4e79; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 642.24 168.00083 
+L 802.56 168.00083 
+Q 806.4 168.00083 806.4 171.840849 
+L 806.4 255.361262 
+Q 806.4 259.201281 802.56 259.201281 
+L 642.24 259.201281 
+Q 638.4 259.201281 638.4 255.361262 
+L 638.4 171.840849 
+Q 638.4 168.00083 642.24 168.00083 
+z
+" clip-path="url(#pf248032e90)" style="fill: #f5f5f6; stroke: #6b7280; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 23.04 278.401375 
+L 183.36 278.401375 
+Q 187.2 278.401375 187.2 282.241394 
+L 187.2 365.761807 
+Q 187.2 369.601826 183.36 369.601826 
+L 23.04 369.601826 
+Q 19.2 369.601826 19.2 365.761807 
+L 19.2 282.241394 
+Q 19.2 278.401375 23.04 278.401375 
+z
+" clip-path="url(#pf248032e90)" style="fill: #f7f3ed; stroke: #8a5a00; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 229.44 278.401375 
+L 389.76 278.401375 
+Q 393.6 278.401375 393.6 282.241394 
+L 393.6 365.761807 
+Q 393.6 369.601826 389.76 369.601826 
+L 229.44 369.601826 
+Q 225.6 369.601826 225.6 365.761807 
+L 225.6 282.241394 
+Q 225.6 278.401375 229.44 278.401375 
+z
+" clip-path="url(#pf248032e90)" style="fill: #f7f3ed; stroke: #8a5a00; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 435.84 278.401375 
+L 596.16 278.401375 
+Q 600 278.401375 600 282.241394 
+L 600 365.761807 
+Q 600 369.601826 596.16 369.601826 
+L 435.84 369.601826 
+Q 432 369.601826 432 365.761807 
+L 432 282.241394 
+Q 432 278.401375 435.84 278.401375 
+z
+" clip-path="url(#pf248032e90)" style="fill: #f7f3ed; stroke: #8a5a00; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 642.24 278.401375 
+L 802.56 278.401375 
+Q 806.4 278.401375 806.4 282.241394 
+L 806.4 365.761807 
+Q 806.4 369.601826 802.56 369.601826 
+L 642.24 369.601826 
+Q 638.4 369.601826 638.4 365.761807 
+L 638.4 282.241394 
+Q 638.4 278.401375 642.24 278.401375 
+z
+" clip-path="url(#pf248032e90)" style="fill: #f7f3ed; stroke: #8a5a00; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 23.04 389.761926 
+L 581.76 389.761926 
+Q 585.6 389.761926 585.6 393.601945 
+L 585.6 442.562187 
+Q 585.6 446.402206 581.76 446.402206 
+L 23.04 446.402206 
+Q 19.2 446.402206 19.2 442.562187 
+L 19.2 393.601945 
+Q 19.2 389.761926 23.04 389.761926 
+z
+" clip-path="url(#pf248032e90)" style="fill: #f7f3ed; stroke: #8a5a00; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 599.04 389.761926 
+L 816.96 389.761926 
+Q 820.8 389.761926 820.8 393.601945 
+L 820.8 442.562187 
+Q 820.8 446.402206 816.96 446.402206 
+L 599.04 446.402206 
+Q 595.2 446.402206 595.2 442.562187 
+L 595.2 393.601945 
+Q 595.2 389.761926 599.04 389.761926 
+z
+" clip-path="url(#pf248032e90)" style="fill: #f5f5f6; stroke: #6b7280; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 22.08 48.000237 
+L 841.92 48.000237 
+" clip-path="url(#pf248032e90)" style="fill: none; stroke: #c7d2dd; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 22.08 462.722286 
+L 841.92 462.722286 
+" clip-path="url(#pf248032e90)" style="fill: none; stroke: #c7d2dd; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 188.200898 103.20051 
+Q 205.920034 103.20051 222.185726 103.20051 
+" clip-path="url(#pf248032e90)" style="fill: none; stroke: #5f6b7a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 216.985726 100.60051 
+L 222.185726 103.20051 
+L 216.985726 105.80051 
+z
+" clip-path="url(#pf248032e90)" style="fill: #5f6b7a; stroke: #5f6b7a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 394.600898 103.20051 
+Q 412.320034 103.20051 428.585726 103.20051 
+" clip-path="url(#pf248032e90)" style="fill: none; stroke: #5f6b7a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 423.385726 100.60051 
+L 428.585726 103.20051 
+L 423.385726 105.80051 
+z
+" clip-path="url(#pf248032e90)" style="fill: #5f6b7a; stroke: #5f6b7a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 601.000898 103.20051 
+Q 618.720034 103.20051 634.985726 103.20051 
+" clip-path="url(#pf248032e90)" style="fill: none; stroke: #5f6b7a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 629.785726 100.60051 
+L 634.985726 103.20051 
+L 629.785726 105.80051 
+z
+" clip-path="url(#pf248032e90)" style="fill: #5f6b7a; stroke: #5f6b7a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 188.200898 213.601055 
+Q 205.920034 213.601055 222.185726 213.601055 
+" clip-path="url(#pf248032e90)" style="fill: none; stroke: #5f6b7a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 216.985726 211.001055 
+L 222.185726 213.601055 
+L 216.985726 216.201055 
+z
+" clip-path="url(#pf248032e90)" style="fill: #5f6b7a; stroke: #5f6b7a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 394.600898 213.601055 
+Q 412.320034 213.601055 428.585726 213.601055 
+" clip-path="url(#pf248032e90)" style="fill: none; stroke: #5f6b7a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 423.385726 211.001055 
+L 428.585726 213.601055 
+L 423.385726 216.201055 
+z
+" clip-path="url(#pf248032e90)" style="fill: #5f6b7a; stroke: #5f6b7a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 188.200898 324.001601 
+Q 205.920034 324.001601 222.185726 324.001601 
+" clip-path="url(#pf248032e90)" style="fill: none; stroke: #5f6b7a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 216.985726 321.401601 
+L 222.185726 324.001601 
+L 216.985726 326.601601 
+z
+" clip-path="url(#pf248032e90)" style="fill: #5f6b7a; stroke: #5f6b7a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 394.600898 324.001601 
+Q 412.320034 324.001601 428.585726 324.001601 
+" clip-path="url(#pf248032e90)" style="fill: none; stroke: #5f6b7a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 423.385726 321.401601 
+L 428.585726 324.001601 
+L 423.385726 326.601601 
+z
+" clip-path="url(#pf248032e90)" style="fill: #5f6b7a; stroke: #5f6b7a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 601.000898 324.001601 
+Q 618.720034 324.001601 634.985726 324.001601 
+" clip-path="url(#pf248032e90)" style="fill: none; stroke: #5f6b7a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 629.785726 321.401601 
+L 634.985726 324.001601 
+L 629.785726 326.601601 
+z
+" clip-path="url(#pf248032e90)" style="fill: #5f6b7a; stroke: #5f6b7a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 297.6 149.802693 
+Q 297.6 157.923049 297.6 164.58996 
+" clip-path="url(#pf248032e90)" style="fill: none; stroke: #5f6b7a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 300.2 159.38996 
+L 297.6 164.58996 
+L 295 159.38996 
+z
+" clip-path="url(#pf248032e90)" style="fill: #5f6b7a; stroke: #5f6b7a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 508.8 166.998872 
+Q 508.8 158.878517 508.8 152.211605 
+" clip-path="url(#pf248032e90)" style="fill: none; stroke-dasharray: 5.2,3.9; stroke-dashoffset: 0; stroke: #5f6b7a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 506.2 157.411605 
+L 508.8 152.211605 
+L 511.4 157.411605 
+z
+" clip-path="url(#pf248032e90)" style="fill: #5f6b7a; stroke-dasharray: 5.2,3.9; stroke-dashoffset: 0; stroke: #5f6b7a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 96 369.601826 
+L 96 380.161878 
+" clip-path="url(#pf248032e90)" style="fill: none; stroke-dasharray: 4.8,3.6; stroke-dashoffset: 0; stroke: #8a5a00; stroke-width: 1.2"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 96 380.161878 
+L 705.6 380.161878 
+" clip-path="url(#pf248032e90)" style="fill: none; stroke-dasharray: 4.8,3.6; stroke-dashoffset: 0; stroke: #8a5a00; stroke-width: 1.2"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 705.6 380.161878 
+L 705.6 370.561831 
+" clip-path="url(#pf248032e90)" style="fill: none; stroke-dasharray: 4.8,3.6; stroke-dashoffset: 0; stroke: #8a5a00; stroke-width: 1.2"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 705.6 378.160306 
+Q 705.6 375.360965 705.6 373.903266 
+" style="fill: none; stroke: #8a5a00; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 703 379.103266 
+L 705.6 373.903266 
+L 708.2 379.103266 
+z
+" style="fill: #8a5a00; stroke: #8a5a00; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="32.16" y="32.775684" transform="rotate(-0 32.16 32.775684)">D</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 17.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="48.96" y="29.617346" transform="rotate(-0 48.96 29.617346)">Diagrama de clases del dominio</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="49.44" y="44.254683" transform="rotate(-0 49.44 44.254683)">13 tablas SQLAlchemy y sus relaciones reales</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="22.08" y="470.402324" transform="rotate(-0 22.08 470.402324)">AQUA NORM · Análisis técnico del software</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #52606d" x="841.92" y="470.402324" transform="rotate(-0 841.92 470.402324)">Diagrama D</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 11.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0b2545" x="24.96" y="70.101632" transform="rotate(-0 24.96 70.101632)">User</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="82.432597" transform="rotate(-0 24.96 82.432597)">id · email (único)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="93.063052" transform="rotate(-0 24.96 93.063052)">full_name</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="104.045506" transform="rotate(-0 24.96 104.045506)">hashed_password</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="115.02796" transform="rotate(-0 24.96 115.02796)">role · is_active</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="126.010415" transform="rotate(-0 24.96 126.010415)">created_at</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #52606d" x="181.44" y="67.391181" transform="rotate(-0 181.44 67.391181)">«table»</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="24.96" y="144.671563" transform="rotate(-0 24.96 144.671563)">1 — N informes y extracciones</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 11.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0b6fa4" x="231.36" y="70.102522" transform="rotate(-0 231.36 70.102522)">LaboratoryReport</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="231.36" y="82.080597" transform="rotate(-0 231.36 82.080597)">sample_code · report_name</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="231.36" y="93.063052" transform="rotate(-0 231.36 93.063052)">laboratory · sample_date</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="231.36" y="104.045506" transform="rotate(-0 231.36 104.045506)">file_type · status</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="231.36" y="115.02796" transform="rotate(-0 231.36 115.02796)">metadata_json</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="231.36" y="126.010415" transform="rotate(-0 231.36 126.010415)">owner_id (FK)</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #52606d" x="387.84" y="67.391181" transform="rotate(-0 387.84 67.391181)">«table»</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="231.36" y="144.959563" transform="rotate(-0 231.36 144.959563)">1 — N resultados y análisis</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 11.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5b4b8a" x="437.76" y="70.102522" transform="rotate(-0 437.76 70.102522)">ReportResult</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="437.76" y="82.080597" transform="rotate(-0 437.76 82.080597)">raw_parameter · parameter_key</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="437.76" y="93.063052" transform="rotate(-0 437.76 93.063052)">value_text · value_numeric</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="437.76" y="104.045506" transform="rotate(-0 437.76 104.045506)">unit · qualifier · basis</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="437.76" y="115.02796" transform="rotate(-0 437.76 115.02796)">parameter_id (FK)</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="437.76" y="126.010415" transform="rotate(-0 437.76 126.010415)">row_order</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #52606d" x="594.24" y="67.391181" transform="rotate(-0 594.24 67.391181)">«table»</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="437.76" y="144.671563" transform="rotate(-0 437.76 144.671563)">valor tal como lo reporta el laboratorio</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 11.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5b4b8a" x="644.16" y="70.101632" transform="rotate(-0 644.16 70.101632)">Parameter</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="82.080597" transform="rotate(-0 644.16 82.080597)">canonical_name</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="93.063052" transform="rotate(-0 644.16 93.063052)">parameter_key</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="104.045506" transform="rotate(-0 644.16 104.045506)">category · default_unit</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="115.02796" transform="rotate(-0 644.16 115.02796)">aliases (JSON)</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="126.010415" transform="rotate(-0 644.16 126.010415)">description</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #52606d" x="800.64" y="67.391181" transform="rotate(-0 800.64 67.391181)">«table»</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="644.16" y="144.959563" transform="rotate(-0 644.16 144.959563)">catálogo: 180 parámetros</text>
+   </g>
+   <g id="text_38">
+    <text style="font-weight: 700; font-size: 11.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0e7c86" x="24.96" y="180.503068" transform="rotate(-0 24.96 180.503068)">AIExtraction</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="192.481143" transform="rotate(-0 24.96 192.481143)">filename · status</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="203.463597" transform="rotate(-0 24.96 203.463597)">provider · confidence</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="214.446051" transform="rotate(-0 24.96 214.446051)">needs_review</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="225.428506" transform="rotate(-0 24.96 225.428506)">items_json · stats_json</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="236.41096" transform="rotate(-0 24.96 236.41096)">report_id / analysis_id</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #52606d" x="181.44" y="177.791726" transform="rotate(-0 181.44 177.791726)">«table»</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="24.96" y="255.360108" transform="rotate(-0 24.96 255.360108)">trazabilidad de la extracción</text>
+   </g>
+   <g id="text_46">
+    <text style="font-weight: 700; font-size: 11.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f4e79" x="231.36" y="180.503068" transform="rotate(-0 231.36 180.503068)">Analysis</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="231.36" y="192.481143" transform="rotate(-0 231.36 192.481143)">normative_label</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="231.36" y="203.463597" transform="rotate(-0 231.36 203.463597)">subcategory_label</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="231.36" y="214.446051" transform="rotate(-0 231.36 214.446051)">total_* · found · not_found</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="231.36" y="225.428506" transform="rotate(-0 231.36 225.428506)">compliant · non_compliant</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="231.36" y="236.41096" transform="rotate(-0 231.36 236.41096)">compliance_percentage</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #52606d" x="387.84" y="177.791726" transform="rotate(-0 387.84 177.791726)">«table»</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="231.36" y="255.360108" transform="rotate(-0 231.36 255.360108)">una comparación por norma</text>
+   </g>
+   <g id="text_54">
+    <text style="font-weight: 700; font-size: 11.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f4e79" x="437.76" y="180.503068" transform="rotate(-0 437.76 180.503068)">AnalysisResult</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="437.76" y="192.480455" transform="rotate(-0 437.76 192.480455)">parameter_name</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="437.76" y="203.463597" transform="rotate(-0 437.76 203.463597)">result_value · unit</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="437.76" y="214.446051" transform="rotate(-0 437.76 214.446051)">norm_value_text</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="437.76" y="225.427818" transform="rotate(-0 437.76 225.427818)">status</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="437.76" y="236.41096" transform="rotate(-0 437.76 236.41096)">observation · row_order</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #52606d" x="594.24" y="177.791726" transform="rotate(-0 594.24 177.791726)">«table»</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="437.76" y="255.360108" transform="rotate(-0 437.76 255.360108)">una fila por parámetro evaluado</text>
+   </g>
+   <g id="text_62">
+    <text style="font-weight: 700; font-size: 11.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b7280" x="644.16" y="180.503068" transform="rotate(-0 644.16 180.503068)">AuditLog</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="192.481143" transform="rotate(-0 644.16 192.481143)">action · entity</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="203.463597" transform="rotate(-0 644.16 203.463597)">entity_id</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="214.446051" transform="rotate(-0 644.16 214.446051)">detail</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="225.428506" transform="rotate(-0 644.16 225.428506)">user_id</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="236.41096" transform="rotate(-0 644.16 236.41096)">created_at</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #52606d" x="800.64" y="177.791726" transform="rotate(-0 800.64 177.791726)">«table»</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="644.16" y="255.072108" transform="rotate(-0 644.16 255.072108)">sin FK estricta: entidad + id</text>
+   </g>
+   <g id="text_70">
+    <text style="font-weight: 700; font-size: 11.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #8a5a00" x="24.96" y="290.903613" transform="rotate(-0 24.96 290.903613)">Normative</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="302.881688" transform="rotate(-0 24.96 302.881688)">code · short_name</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="313.864143" transform="rotate(-0 24.96 313.864143)">authority · version</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="324.845909" transform="rotate(-0 24.96 324.845909)">scope</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="335.829051" transform="rotate(-0 24.96 335.829051)">is_active</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="346.811505" transform="rotate(-0 24.96 346.811505)">source_url</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #52606d" x="181.44" y="288.192272" transform="rotate(-0 181.44 288.192272)">«table»</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="24.96" y="365.472091" transform="rotate(-0 24.96 365.472091)">D.S. 031 y D.S. 004</text>
+   </g>
+   <g id="text_78">
+    <text style="font-weight: 700; font-size: 11.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #8a5a00" x="231.36" y="290.902723" transform="rotate(-0 231.36 290.902723)">NormCategory</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="231.36" y="302.881688" transform="rotate(-0 231.36 302.881688)">code · name</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="231.36" y="313.864143" transform="rotate(-0 231.36 313.864143)">order</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="231.36" y="324.846597" transform="rotate(-0 231.36 324.846597)">description</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="231.36" y="335.829051" transform="rotate(-0 231.36 335.829051)">normative_id (FK)</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #52606d" x="387.84" y="288.192272" transform="rotate(-0 387.84 288.192272)">«table»</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="231.36" y="365.760654" transform="rotate(-0 231.36 365.760654)">anexos o categorías</text>
+   </g>
+   <g id="text_85">
+    <text style="font-weight: 700; font-size: 11.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #8a5a00" x="437.76" y="290.903613" transform="rotate(-0 437.76 290.903613)">NormSubcategory</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="437.76" y="302.881688" transform="rotate(-0 437.76 302.881688)">code · name</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="437.76" y="313.864143" transform="rotate(-0 437.76 313.864143)">order</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="437.76" y="324.846597" transform="rotate(-0 437.76 324.846597)">description</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="437.76" y="335.829051" transform="rotate(-0 437.76 335.829051)">category_id (FK)</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #52606d" x="594.24" y="288.192272" transform="rotate(-0 594.24 288.192272)">«table»</text>
+   </g>
+   <g id="text_91">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="437.76" y="365.472091" transform="rotate(-0 437.76 365.472091)">A1…E3, anexos I–IV</text>
+   </g>
+   <g id="text_92">
+    <text style="font-weight: 700; font-size: 11.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #8a5a00" x="644.16" y="290.903613" transform="rotate(-0 644.16 290.903613)">NormLimit</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="302.881688" transform="rotate(-0 644.16 302.881688)">parameter_key · operator</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="313.864143" transform="rotate(-0 644.16 313.864143)">limit_min · limit_max</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="324.846597" transform="rotate(-0 644.16 324.846597)">unit · basis</text>
+   </g>
+   <g id="text_96">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="335.829051" transform="rotate(-0 644.16 335.829051)">condition · special_rule</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="346.811505" transform="rotate(-0 644.16 346.811505)">subcategory_id / normative_id</text>
+   </g>
+   <g id="text_98">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #52606d" x="800.64" y="288.192272" transform="rotate(-0 800.64 288.192272)">«table»</text>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="644.16" y="365.760654" transform="rotate(-0 644.16 365.760654)">809 límites cargados</text>
+   </g>
+   <g id="text_100">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52606d" x="206.4" y="100.03078" transform="rotate(-0 206.4 100.03078)">1 → 0..*</text>
+   </g>
+   <g id="text_101">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52606d" x="412.8" y="100.03078" transform="rotate(-0 412.8 100.03078)">1 → 0..*</text>
+   </g>
+   <g id="text_102">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52606d" x="619.2" y="100.03078" transform="rotate(-0 619.2 100.03078)">0..1 → 1</text>
+   </g>
+   <g id="text_103">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52606d" x="206.4" y="210.431325" transform="rotate(-0 206.4 210.431325)">0..1 → 1</text>
+   </g>
+   <g id="text_104">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52606d" x="412.8" y="210.431325" transform="rotate(-0 412.8 210.431325)">1 → 1..*</text>
+   </g>
+   <g id="text_105">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52606d" x="206.4" y="320.831871" transform="rotate(-0 206.4 320.831871)">1 → 1..*</text>
+   </g>
+   <g id="text_106">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52606d" x="412.8" y="320.831871" transform="rotate(-0 412.8 320.831871)">1 → 1..*</text>
+   </g>
+   <g id="text_107">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52606d" x="619.2" y="320.831871" transform="rotate(-0 619.2 320.831871)">1 → 0..*</text>
+   </g>
+   <g id="text_108">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="304.32" y="160.991081" transform="rotate(-0 304.32 160.991081)">1 → 0..*</text>
+   </g>
+   <g id="text_109">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="515.52" y="160.991081" transform="rotate(-0 515.52 160.991081)">0..1</text>
+   </g>
+   <g id="text_110">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #8a5a00" x="393.6" y="376.640643" transform="rotate(-0 393.6 376.640643)">Normative 1 → 0..* NormLimit · límites sin subcategoría (D.S. 031)</text>
+   </g>
+   <g id="text_111">
+    <text style="font-weight: 700; font-size: 9.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #8a5a00" x="24.96" y="401.048413" transform="rotate(-0 24.96 401.048413)">Lectura del modelo</text>
+   </g>
+   <g id="text_112">
+    <text style="font-size: 7.65px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="411.410009" transform="rotate(-0 24.96 411.410009)">Cada informe pertenece a un usuario y contiene resultados normalizados (ReportResult).</text>
+   </g>
+   <g id="text_113">
+    <text style="font-size: 7.65px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="421.263256" transform="rotate(-0 24.96 421.263256)">Un informe puede compararse con varias normas o subcategorías: Analysis 1—N AnalysisResult.</text>
+   </g>
+   <g id="text_114">
+    <text style="font-size: 7.65px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="430.810503" transform="rotate(-0 24.96 430.810503)">ReportResult 0..1—1 Parameter: si el nombre no se reconoce, la fila queda sin vínculo al catálogo.</text>
+   </g>
+   <g id="text_115">
+    <text style="font-size: 7.65px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="440.35775" transform="rotate(-0 24.96 440.35775)">AIExtraction conserva la extracción original con SET NULL al borrar informe o análisis (trazabilidad).</text>
+   </g>
+   <g id="text_116">
+    <text style="font-weight: 700; font-size: 9.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b7280" x="600.96" y="400.744476" transform="rotate(-0 600.96 400.744476)">Tabla 13 · AITrainingExample</text>
+   </g>
+   <g id="text_117">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="600.96" y="411.490289" transform="rotate(-0 600.96 411.490289)">kind · provider · created_at</text>
+   </g>
+   <g id="text_118">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="600.96" y="421.973541" transform="rotate(-0 600.96 421.973541)">original_json y corrected_json separados</text>
+   </g>
+   <g id="text_119">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="600.96" y="432.456793" transform="rotate(-0 600.96 432.456793)">aprende plantillas sin memorizar valores</text>
+   </g>
+   <g id="text_120">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="19.2" y="460.640962" transform="rotate(-0 19.2 460.640962)">El comportamiento no vive en las entidades: comparison.py, reports.py y ai/* implementan la lógica sobre estas tablas.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf248032e90">
+   <rect x="0" y="0" width="864" height="485.7624"/>
+  </clipPath>
+ </defs>
+</svg>

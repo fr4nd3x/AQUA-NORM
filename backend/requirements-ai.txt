@@ -1,0 +1,23 @@
+# AQUA NORM - dependencias opcionales del módulo de análisis inteligente (IA)
+#
+# El módulo de IA funciona sin estas dependencias para PDF con texto, Excel y
+# CSV. Instálelas sólo si necesita OCR de imágenes/PDF escaneados:
+#
+#   pip install -r backend/requirements-ai.txt
+#
+# También debe instalar el binario de Tesseract y los idiomas spa/eng.
+# El comando siguiente detecta el motor, descarga los idiomas que falten en
+# storage/tessdata y ejecuta una prueba real:
+#   python backend/tools/setup_ocr.py
+#   - Windows: winget install --id UB-Mannheim.TesseractOCR --exact
+#   - Linux:   apt install tesseract-ocr tesseract-ocr-spa tesseract-ocr-eng
+#   - macOS:   brew install tesseract tesseract-lang
+# Si Tesseract no está en el PATH, defina TESSERACT_CMD en backend/.env.
+#
+# El proveedor de lenguaje opcional (OpenAI/Ollama) usa la biblioteca estándar
+# (urllib), por lo que no requiere paquetes adicionales de Python.
+
+pytesseract>=0.3.13
+Pillow>=10.0
+# Se usa para estimar y corregir la inclinación de páginas escaneadas.
+numpy>=1.26

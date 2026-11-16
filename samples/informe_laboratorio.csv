@@ -1,0 +1,20 @@
+﻿Informe de ensayo,Informe de ensayo IE-2026-001
+Laboratorio de ensayo,Laboratorio de Ensayo AQUA LAB
+Código de muestra,M-2026-001
+Fecha de muestreo,02/11/2026
+Matriz,Agua de consumo humano
+Observación,Datos ficticios para demostración de AQUA NORM.
+
+Parámetro,Resultado,Unidad,Método
+pH,7.4,Unidad de pH,SM 4500-H B
+Turbiedad,8.0,UNT,SM 2130 B
+Color verdadero,12,UCV,SM 2120 C
+Nitratos,12.0,mg/L,SM 4500-NO3 E
+Nitritos,0.05,mg/L,SM 4500-NO2 B
+Amonio,0.30,mg/L,SM 4500-NH3 C
+Plomo,0.050,mg/L,EPA 200.8
+Arsénico,0.020,mg/L,EPA 200.8
+Cadmio,0.004,mg/L,EPA 200.8
+Mercurio,0.002,mg/L,EPA 200.8
+Escherichia coli,0,NMP/100 mL,SM 9223 B
+Coliformes totales,0,NMP/100 mL,SM 9222 B

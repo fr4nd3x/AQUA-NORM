@@ -1,0 +1,523 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="485.7624pt" viewBox="0 0 864 485.7624" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-15T21:47:30.696895</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 485.7624 
+L 864 485.7624 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 24.96 14.400071 
+L 39.36 14.400071 
+Q 42.24 14.400071 42.24 17.280085 
+L 42.24 38.40019 
+Q 42.24 41.280204 39.36 41.280204 
+L 24.96 41.280204 
+Q 22.08 41.280204 22.08 38.40019 
+L 22.08 17.280085 
+Q 22.08 14.400071 24.96 14.400071 
+z
+" clip-path="url(#p98bedaa46a)" style="fill: #334e68"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 24 52.800261 
+L 840 52.800261 
+Q 844.8 52.800261 844.8 57.600285 
+L 844.8 115.200569 
+Q 844.8 120.000593 840 120.000593 
+L 24 120.000593 
+Q 19.2 120.000593 19.2 115.200569 
+L 19.2 57.600285 
+Q 19.2 52.800261 24 52.800261 
+z
+" clip-path="url(#p98bedaa46a)" style="fill: #f3f8fa; stroke-dasharray: 7.2,4.8; stroke-dashoffset: 0; stroke: #85b7d2; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 24 125.760621 
+L 840 125.760621 
+Q 844.8 125.760621 844.8 130.560645 
+L 844.8 189.120934 
+Q 844.8 193.920958 840 193.920958 
+L 24 193.920958 
+Q 19.2 193.920958 19.2 189.120934 
+L 19.2 130.560645 
+Q 19.2 125.760621 24 125.760621 
+z
+" clip-path="url(#p98bedaa46a)" style="fill: #f5f6f7; stroke-dasharray: 7.2,4.8; stroke-dashoffset: 0; stroke: #99a6b3; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 24 197.760977 
+L 840 197.760977 
+Q 844.8 197.760977 844.8 202.561001 
+L 844.8 343.681698 
+Q 844.8 348.481722 840 348.481722 
+L 24 348.481722 
+Q 19.2 348.481722 19.2 343.681698 
+L 19.2 202.561001 
+Q 19.2 197.760977 24 197.760977 
+z
+" clip-path="url(#p98bedaa46a)" style="fill: #f4f6f8; stroke-dasharray: 7.2,4.8; stroke-dashoffset: 0; stroke: #8fa6bc; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 24 353.281745 
+L 840 353.281745 
+Q 844.8 353.281745 844.8 358.081769 
+L 844.8 427.202111 
+Q 844.8 432.002134 840 432.002134 
+L 24 432.002134 
+Q 19.2 432.002134 19.2 427.202111 
+L 19.2 358.081769 
+Q 19.2 353.281745 24 353.281745 
+z
+" clip-path="url(#p98bedaa46a)" style="fill: #f9f7f2; stroke-dasharray: 7.2,4.8; stroke-dashoffset: 0; stroke: #c4ac80; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 32.64 70.080346 
+L 404.16 70.080346 
+Q 408 70.080346 408 73.920365 
+L 408 112.320555 
+Q 408 116.160574 404.16 116.160574 
+L 32.64 116.160574 
+Q 28.8 116.160574 28.8 112.320555 
+L 28.8 73.920365 
+Q 28.8 70.080346 32.64 70.080346 
+z
+" clip-path="url(#p98bedaa46a)" style="fill: #eef5f9; stroke: #0b6fa4; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 421.44 70.080346 
+L 831.36 70.080346 
+Q 835.2 70.080346 835.2 73.920365 
+L 835.2 112.320555 
+Q 835.2 116.160574 831.36 116.160574 
+L 421.44 116.160574 
+Q 417.6 116.160574 417.6 112.320555 
+L 417.6 73.920365 
+Q 417.6 70.080346 421.44 70.080346 
+z
+" clip-path="url(#p98bedaa46a)" style="fill: #eef5f9; stroke: #0b6fa4; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 32.64 142.080702 
+L 831.36 142.080702 
+Q 835.2 142.080702 835.2 145.920721 
+L 835.2 183.360906 
+Q 835.2 187.200925 831.36 187.200925 
+L 32.64 187.200925 
+Q 28.8 187.200925 28.8 183.360906 
+L 28.8 145.920721 
+Q 28.8 142.080702 32.64 142.080702 
+z
+" clip-path="url(#p98bedaa46a)" style="fill: #f1f3f4; stroke: #334e68; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 32.64 211.201043 
+L 178.56 211.201043 
+Q 182.4 211.201043 182.4 215.041062 
+L 182.4 331.201636 
+Q 182.4 335.041655 178.56 335.041655 
+L 32.64 335.041655 
+Q 28.8 335.041655 28.8 331.201636 
+L 28.8 215.041062 
+Q 28.8 211.201043 32.64 211.201043 
+z
+" clip-path="url(#p98bedaa46a)" style="fill: #eef6f7; stroke: #0e7c86; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 195.84 211.201043 
+L 341.76 211.201043 
+Q 345.6 211.201043 345.6 215.041062 
+L 345.6 331.201636 
+Q 345.6 335.041655 341.76 335.041655 
+L 195.84 335.041655 
+Q 192 335.041655 192 331.201636 
+L 192 215.041062 
+Q 192 211.201043 195.84 211.201043 
+z
+" clip-path="url(#p98bedaa46a)" style="fill: #eff3f6; stroke: #1f4e79; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 359.04 211.201043 
+L 504.96 211.201043 
+Q 508.8 211.201043 508.8 215.041062 
+L 508.8 331.201636 
+Q 508.8 335.041655 504.96 335.041655 
+L 359.04 335.041655 
+Q 355.2 335.041655 355.2 331.201636 
+L 355.2 215.041062 
+Q 355.2 211.201043 359.04 211.201043 
+z
+" clip-path="url(#p98bedaa46a)" style="fill: #f0f6f1; stroke: #2e7d32; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 522.24 211.201043 
+L 668.16 211.201043 
+Q 672 211.201043 672 215.041062 
+L 672 331.201636 
+Q 672 335.041655 668.16 335.041655 
+L 522.24 335.041655 
+Q 518.4 335.041655 518.4 331.201636 
+L 518.4 215.041062 
+Q 518.4 211.201043 522.24 211.201043 
+z
+" clip-path="url(#p98bedaa46a)" style="fill: #f4f2f7; stroke: #5b4b8a; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 685.44 211.201043 
+L 831.36 211.201043 
+Q 835.2 211.201043 835.2 215.041062 
+L 835.2 331.201636 
+Q 835.2 335.041655 831.36 335.041655 
+L 685.44 335.041655 
+Q 681.6 335.041655 681.6 331.201636 
+L 681.6 215.041062 
+Q 681.6 211.201043 685.44 211.201043 
+z
+" clip-path="url(#p98bedaa46a)" style="fill: #f5f5f6; stroke: #6b7280; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 32.64 367.681817 
+L 274.56 367.681817 
+Q 278.4 367.681817 278.4 371.521836 
+L 278.4 415.682054 
+Q 278.4 419.522073 274.56 419.522073 
+L 32.64 419.522073 
+Q 28.8 419.522073 28.8 415.682054 
+L 28.8 371.521836 
+Q 28.8 367.681817 32.64 367.681817 
+z
+" clip-path="url(#p98bedaa46a)" style="fill: #f7f3ed; stroke: #8a5a00; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 291.84 367.681817 
+L 533.76 367.681817 
+Q 537.6 367.681817 537.6 371.521836 
+L 537.6 415.682054 
+Q 537.6 419.522073 533.76 419.522073 
+L 291.84 419.522073 
+Q 288 419.522073 288 415.682054 
+L 288 371.521836 
+Q 288 367.681817 291.84 367.681817 
+z
+" clip-path="url(#p98bedaa46a)" style="fill: #f7f3ed; stroke: #8a5a00; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 551.04 367.681817 
+L 831.36 367.681817 
+Q 835.2 367.681817 835.2 371.521836 
+L 835.2 415.682054 
+Q 835.2 419.522073 831.36 419.522073 
+L 551.04 419.522073 
+Q 547.2 419.522073 547.2 415.682054 
+L 547.2 371.521836 
+Q 547.2 367.681817 551.04 367.681817 
+z
+" clip-path="url(#p98bedaa46a)" style="fill: #f7f3ed; stroke: #8a5a00; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 22.08 48.000237 
+L 841.92 48.000237 
+" clip-path="url(#p98bedaa46a)" style="fill: none; stroke: #c7d2dd; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 22.08 462.722286 
+L 841.92 462.722286 
+" clip-path="url(#p98bedaa46a)" style="fill: none; stroke: #c7d2dd; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 432 117.163001 
+Q 432 128.643218 432 138.222777 
+" clip-path="url(#p98bedaa46a)" style="fill: none; stroke: #0b6fa4; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 434.6 133.022777 
+L 432 138.222777 
+L 429.4 133.022777 
+z
+" clip-path="url(#p98bedaa46a)" style="fill: #0b6fa4; stroke: #0b6fa4; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 432 188.199367 
+Q 432 198.72109 432 207.453959 
+" clip-path="url(#p98bedaa46a)" style="fill: none; stroke: #334e68; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 434.6 202.253959 
+L 432 207.453959 
+L 429.4 202.253959 
+z
+" clip-path="url(#p98bedaa46a)" style="fill: #334e68; stroke: #334e68; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 432 336.043262 
+Q 432 350.882587 432 363.933058 
+" clip-path="url(#p98bedaa46a)" style="fill: none; stroke: #8a5a00; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 434.6 358.733058 
+L 432 363.933058 
+L 429.4 358.733058 
+z
+" clip-path="url(#p98bedaa46a)" style="fill: #8a5a00; stroke: #8a5a00; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 28.8 454.082243 
+L 43.2 454.082243 
+" clip-path="url(#p98bedaa46a)" style="fill: none; stroke: #5f6b7a; stroke-width: 1.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 172.8 454.082243 
+L 187.2 454.082243 
+" clip-path="url(#p98bedaa46a)" style="fill: none; stroke-dasharray: 6.8,5.1; stroke-dashoffset: 0; stroke: #52606d; stroke-width: 1.7"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="32.16" y="32.775684" transform="rotate(-0 32.16 32.775684)">B</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 17.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="48.96" y="29.617346" transform="rotate(-0 48.96 29.617346)">Arquitectura general del software</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="49.44" y="44.638683" transform="rotate(-0 49.44 44.638683)">Capas, componentes y comunicación real entre módulos</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="22.08" y="470.402324" transform="rotate(-0 22.08 470.402324)">AQUA NORM · Análisis técnico del software</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #52606d" x="841.92" y="470.402324" transform="rotate(-0 841.92 470.402324)">Diagrama B</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0b6fa4" x="25.92" y="65.450045" transform="rotate(-0 25.92 65.450045)">1 · PRESENTACIÓN (NAVEGADOR)</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #334e68" x="25.92" y="136.818414" transform="rotate(-0 25.92 136.818414)">2 · API REST (FASTAPI)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f4e79" x="25.92" y="210.410762" transform="rotate(-0 25.92 210.410762)">3 · LÓGICA DE NEGOCIO Y SERVICIOS PYTHON</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #8a5a00" x="25.92" y="364.339538" transform="rotate(-0 25.92 364.339538)">4 · PERSISTENCIA Y ARCHIVOS</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0b6fa4" x="34.56" y="81.974709" transform="rotate(-0 34.56 81.974709)">SPA · HTML + CSS + JavaScript</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7.15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="34.56" y="92.327712" transform="rotate(-0 34.56 92.327712)">index.html · app.js (router por hash) · api.js (fetch + JWT)</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="34.56" y="101.536956" transform="rotate(-0 34.56 101.536956)">11 vistas: inicio, IA, manual, comparación, historial, reportes…</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7.15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="34.56" y="110.4602" transform="rotate(-0 34.56 110.4602)">Bootstrap 5.3.3 · Chart.js 4.4.3 · sin paso de compilación</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0b6fa4" x="423.36" y="81.974709" transform="rotate(-0 423.36 81.974709)">Navegador del usuario</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="423.36" y="92.327712" transform="rotate(-0 423.36 92.327712)">Consume /api/* y recibe JSON o archivos PDF/XLSX.</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7.15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="423.36" y="101.536956" transform="rotate(-0 423.36 101.536956)">No ejecuta reglas normativas ni OCR: sólo presentación.</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7.15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="423.36" y="110.1742" transform="rotate(-0 423.36 110.1742)">Descarga con Blob; el token JWT se guarda en localStorage.</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #334e68" x="34.56" y="153.975065" transform="rotate(-0 34.56 153.975065)">76 endpoints distribuidos en 10 routers · FastAPI + Pydantic</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6.9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="34.56" y="164.138107" transform="rotate(-0 34.56 164.138107)">auth 5 · reports 6 · analyses 7 · normatives 13 · parameters 5 · dashboard 1 · exports 5 · settings 5 · ai 15 · training 14</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 6.9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="34.56" y="172.749349" transform="rotate(-0 34.56 172.749349)">get_current_user (JWT) y require_admin protegen las rutas; schemas.py valida cada contrato de entrada y salida.</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 6.9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="34.56" y="181.636592" transform="rotate(-0 34.56 181.636592)">Sirve el frontend estático, aplica fallback SPA y CORS; /api/health alimenta el healthcheck del contenedor.</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0e7c86" x="34.56" y="223.999312" transform="rotate(-0 34.56 223.999312)">Motor de análisis IA</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="34.56" y="235.436555" transform="rotate(-0 34.56 235.436555)">ai/pipeline.py orquesta</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="34.56" y="246.419009" transform="rotate(-0 34.56 246.419009)">document.py + ocr.py</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="34.56" y="257.401464" transform="rotate(-0 34.56 257.401464)">matching + validation</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="34.56" y="268.383918" transform="rotate(-0 34.56 268.383918)">llm / vision opcional</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="34.56" y="279.366372" transform="rotate(-0 34.56 279.366372)">learning de plantillas</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f4e79" x="197.76" y="223.999312" transform="rotate(-0 197.76 223.999312)">Comparación</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f4e79" x="197.76" y="237.26018" transform="rotate(-0 197.76 237.26018)">normativa</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="197.76" y="249.497423" transform="rotate(-0 197.76 249.497423)">comparison.py: 864 líneas</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="197.76" y="260.479877" transform="rotate(-0 197.76 260.479877)">normalizer.py: 873 líneas</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="197.76" y="271.462331" transform="rotate(-0 197.76 271.462331)">límite, unidad y base</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="197.76" y="282.092786" transform="rotate(-0 197.76 282.092786)">4 estados + contadores</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2e7d32" x="360.96" y="223.551312" transform="rotate(-0 360.96 223.551312)">Informes y</text>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2e7d32" x="360.96" y="237.70818" transform="rotate(-0 360.96 237.70818)">exportación</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="360.96" y="249.145423" transform="rotate(-0 360.96 249.145423)">reports.py (ReportLab)</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="360.96" y="260.127877" transform="rotate(-0 360.96 260.127877)">ai/reporting.py</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="360.96" y="271.110331" transform="rotate(-0 360.96 271.110331)">PDF A4 horizontal</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="360.96" y="282.092786" transform="rotate(-0 360.96 282.092786)">Excel (openpyxl)</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="360.96" y="293.42724" transform="rotate(-0 360.96 293.42724)">conclusiones automáticas</text>
+   </g>
+   <g id="text_41">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5b4b8a" x="524.16" y="223.550437" transform="rotate(-0 524.16 223.550437)">Parsers y</text>
+   </g>
+   <g id="text_42">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5b4b8a" x="524.16" y="237.70818" transform="rotate(-0 524.16 237.70818)">normalización</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="524.16" y="249.144735" transform="rotate(-0 524.16 249.144735)">PDF, XLSX y CSV</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="524.16" y="260.479877" transform="rotate(-0 524.16 260.479877)">catálogo de 180 parámetros</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="524.16" y="271.110331" transform="rotate(-0 524.16 271.110331)">146 alias normalizados</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="524.16" y="282.092786" transform="rotate(-0 524.16 282.092786)">unidades y bases</text>
+   </g>
+   <g id="text_47">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b7280" x="687.36" y="223.551312" transform="rotate(-0 687.36 223.551312)">Seguridad y</text>
+   </g>
+   <g id="text_48">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b7280" x="687.36" y="237.70818" transform="rotate(-0 687.36 237.70818)">auditoría</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="687.36" y="249.145423" transform="rotate(-0 687.36 249.145423)">bcrypt + JWT HS256</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="687.36" y="260.127877" transform="rotate(-0 687.36 260.127877)">roles admin / analyst</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="687.36" y="271.462331" transform="rotate(-0 687.36 271.462331)">audit_logs: acción y</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="687.36" y="282.092786" transform="rotate(-0 687.36 282.092786)">entidad</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="687.36" y="293.42724" transform="rotate(-0 687.36 293.42724)">validación de entrada</text>
+   </g>
+   <g id="text_54">
+    <text style="font-weight: 700; font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #8a5a00" x="34.56" y="379.424211" transform="rotate(-0 34.56 379.424211)">SQLAlchemy ORM</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="34.56" y="390.970186" transform="rotate(-0 34.56 390.970186)">13 tablas · sesión por petición</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="34.56" y="401.117438" transform="rotate(-0 34.56 401.117438)">create_all + migraciones ALTER</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="34.56" y="411.60069" transform="rotate(-0 34.56 411.60069)">relaciones y borrado en cascada</text>
+   </g>
+   <g id="text_58">
+    <text style="font-weight: 700; font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #8a5a00" x="293.76" y="379.424211" transform="rotate(-0 293.76 379.424211)">Base de datos</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="293.76" y="390.634186" transform="rotate(-0 293.76 390.634186)">SQLite en desarrollo</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="293.76" y="401.453438" transform="rotate(-0 293.76 401.453438)">PostgreSQL 16 en producción</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="293.76" y="411.93669" transform="rotate(-0 293.76 411.93669)">809 límites normativos cargados</text>
+   </g>
+   <g id="text_62">
+    <text style="font-weight: 700; font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #8a5a00" x="552.96" y="379.840211" transform="rotate(-0 552.96 379.840211)">Archivos y catálogo normativo</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="552.96" y="390.634186" transform="rotate(-0 552.96 390.634186)">storage/uploads · storage/exports</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="552.96" y="401.453438" transform="rotate(-0 552.96 401.453438)">ds031.json (125 límites) · ds004.json (684)</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="552.96" y="411.60069" transform="rotate(-0 552.96 411.60069)">tessdata: spa, eng, osd</text>
+   </g>
+   <g id="text_66">
+    <g id="patch_21">
+     <path d="M 439.802437 133.728631 
+L 539.397562 133.728631 
+Q 541.245563 133.728631 541.245563 131.880631 
+L 541.245563 123.480631 
+Q 541.245563 121.632631 539.397562 121.632631 
+L 439.802437 121.632631 
+Q 437.954437 121.632631 437.954437 123.480631 
+L 437.954437 131.880631 
+Q 437.954437 133.728631 439.802437 133.728631 
+z
+" style="fill: #ffffff; opacity: 0.94"/>
+    </g>
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0b6fa4" x="489.6" y="129.862662" transform="rotate(-0 489.6 129.862662)">HTTP/JSON · Bearer JWT</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #334e68" x="438.72" y="204.951701" transform="rotate(-0 438.72 204.951701)">llamadas Python en proceso</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #8a5a00" x="438.72" y="344.152388" transform="rotate(-0 438.72 344.152388)">sesiones SQLAlchemy · archivos en disco</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="28.8" y="441.264836" transform="rotate(-0 28.8 441.264836)">Privacidad: AI_ALLOW_EXTERNAL_DOCUMENTS=false por defecto; Tesseract corre local y el proveedor LLM es opcional (AI_LLM_ENABLED=false).</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="46.56" y="456.376642" transform="rotate(-0 46.56 456.376642)">Comunicación en proceso</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="190.56" y="456.212642" transform="rotate(-0 190.56 456.212642)">Persistencia / archivo</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p98bedaa46a">
+   <rect x="0" y="0" width="864" height="485.7624"/>
+  </clipPath>
+ </defs>
+</svg>

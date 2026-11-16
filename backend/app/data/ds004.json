@@ -1,0 +1,4767 @@
+{
+  "code": "DS004-2017-MINAM",
+  "name": "Estándares de Calidad Ambiental (ECA) para Agua",
+  "short_name": "D.S. N.° 004-2017-MINAM",
+  "authority": "Ministerio del Ambiente (MINAM)",
+  "version": "2017",
+  "scope": "Cuerpos de agua superficial y marino costeros, según categoría y subcategoría de uso",
+  "source_url": "https://cdn.www.gob.pe/uploads/document/file/12870/DS-004-2017-MINAM.pdf",
+  "notes": "ECA para agua. No usar para agua de consumo humano: para ello corresponde el D.S. N.° 031-2010-SA. Los valores 'No aplica' (**) del documento oficial se omiten de la base evaluable.",
+  "categories": [
+    {
+      "code": "1",
+      "name": "Categoría 1: Poblacional y recreacional",
+      "description": "Aguas superficiales destinadas a la producción de agua potable y aguas para recreación.",
+      "subcategories": [
+        {
+          "code": "A1",
+          "name": "Subcategoría A1: Aguas potabilizables con desinfección",
+          "description": "Subcategoría A1: Aguas potabilizables con desinfección",
+          "groups": [
+            {
+              "name": "Físicos-químicos",
+              "parameter_type": "Físico-químico",
+              "limits": [
+                {
+                  "parameter": "Aceites y grasas",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.5
+                },
+                {
+                  "parameter": "Cianuro total",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.07,
+                  "notes": "A1: cianuro total."
+                },
+                {
+                  "parameter": "Cloruros",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 250
+                },
+                {
+                  "parameter": "Color",
+                  "operator": "lte",
+                  "unit": "UCV",
+                  "max": 15,
+                  "notes": "Color verdadero, escala Pt/Co."
+                },
+                {
+                  "parameter": "Conductividad",
+                  "operator": "lte",
+                  "unit": "µS/cm",
+                  "max": 1500
+                },
+                {
+                  "parameter": "Demanda bioquímica de oxígeno (DBO5)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3
+                },
+                {
+                  "parameter": "Dureza total",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 500
+                },
+                {
+                  "parameter": "Demanda química de oxígeno (DQO)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 10
+                },
+                {
+                  "parameter": "Fenoles",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.003
+                },
+                {
+                  "parameter": "Fluoruros",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1.5
+                },
+                {
+                  "parameter": "Fósforo total",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                },
+                {
+                  "parameter": "Materiales flotantes de origen antropogénico",
+                  "operator": "absence",
+                  "unit": "—",
+                  "value_text": "Ausencia de material flotante de origen antrópico"
+                },
+                {
+                  "parameter": "Nitratos",
+                  "operator": "lte",
+                  "unit": "mg NO3/L",
+                  "max": 50,
+                  "basis": "NO3"
+                },
+                {
+                  "parameter": "Nitritos",
+                  "operator": "lte",
+                  "unit": "mg NO2/L",
+                  "max": 3,
+                  "basis": "NO2"
+                },
+                {
+                  "parameter": "Amoniaco- N",
+                  "operator": "lte",
+                  "unit": "mg N/L",
+                  "max": 1.5,
+                  "basis": "N"
+                },
+                {
+                  "parameter": "Oxígeno disuelto",
+                  "operator": "gte",
+                  "unit": "mg/L",
+                  "min": 6,
+                  "notes": "Valor mínimo."
+                },
+                {
+                  "parameter": "pH",
+                  "operator": "range",
+                  "unit": "Unidad de pH",
+                  "max": 8.5,
+                  "min": 6.5
+                },
+                {
+                  "parameter": "Sólidos disueltos totales",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1000
+                },
+                {
+                  "parameter": "Sulfatos",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 250
+                },
+                {
+                  "parameter": "Temperatura",
+                  "operator": "variation",
+                  "unit": "°C",
+                  "max": 3,
+                  "notes": "Δ 3 °C respecto del promedio mensual multianual del área evaluada."
+                },
+                {
+                  "parameter": "Turbiedad",
+                  "operator": "lte",
+                  "unit": "UNT",
+                  "max": 5
+                }
+              ]
+            },
+            {
+              "name": "Inorgánicos",
+              "parameter_type": "Inorgánico",
+              "limits": [
+                {
+                  "parameter": "Aluminio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.9
+                },
+                {
+                  "parameter": "Antimonio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.02
+                },
+                {
+                  "parameter": "Arsénico",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Bario",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.7
+                },
+                {
+                  "parameter": "Berilio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.012
+                },
+                {
+                  "parameter": "Boro",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 2.4
+                },
+                {
+                  "parameter": "Cadmio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.003
+                },
+                {
+                  "parameter": "Cobre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 2
+                },
+                {
+                  "parameter": "Cromo total",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Hierro",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.3
+                },
+                {
+                  "parameter": "Manganeso",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.4
+                },
+                {
+                  "parameter": "Mercurio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001
+                },
+                {
+                  "parameter": "Molibdeno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.07
+                },
+                {
+                  "parameter": "Níquel",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.07
+                },
+                {
+                  "parameter": "Plomo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Selenio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.04
+                },
+                {
+                  "parameter": "Uranio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.02
+                },
+                {
+                  "parameter": "Zinc",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3
+                }
+              ]
+            },
+            {
+              "name": "Orgánicos",
+              "parameter_type": "Orgánico",
+              "limits": [
+                {
+                  "parameter": "Hidrocarburos totales de petróleo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Trihalometanos totales",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1.0,
+                  "notes": "Suma de cocientes respecto de los ECA individuales ≤ 1."
+                },
+                {
+                  "parameter": "Bromoformo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                },
+                {
+                  "parameter": "Cloroformo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.3
+                },
+                {
+                  "parameter": "Dibromoclorometano",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                },
+                {
+                  "parameter": "Bromodiclorometano",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.06
+                },
+                {
+                  "parameter": "1,1,1-Tricloroetano",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.2
+                },
+                {
+                  "parameter": "1,1-Dicloroeteno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.03
+                },
+                {
+                  "parameter": "1,2-Dicloroetano",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.03
+                },
+                {
+                  "parameter": "1,2-Diclorobenceno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1
+                },
+                {
+                  "parameter": "Hexaclorobutadieno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0006
+                },
+                {
+                  "parameter": "Tetracloroeteno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.04
+                },
+                {
+                  "parameter": "Tetracloruro de carbono",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.004
+                },
+                {
+                  "parameter": "Tricloroeteno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.07
+                },
+                {
+                  "parameter": "Benceno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Etilbenceno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.3
+                },
+                {
+                  "parameter": "Tolueno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.7
+                },
+                {
+                  "parameter": "Xilenos",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.5
+                },
+                {
+                  "parameter": "Benzo(a)pireno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0007
+                },
+                {
+                  "parameter": "Pentaclorofenol (PCP)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.009
+                },
+                {
+                  "parameter": "Malatión",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.19
+                },
+                {
+                  "parameter": "Aldrín + Dieldrín",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3e-05
+                },
+                {
+                  "parameter": "Clordano",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0002
+                },
+                {
+                  "parameter": "DDT",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001,
+                  "notes": "Dicloro difenil tricloroetano."
+                },
+                {
+                  "parameter": "Endrin",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0006
+                },
+                {
+                  "parameter": "Heptacloro + Heptacloro Epóxido",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3e-05
+                },
+                {
+                  "parameter": "Lindano",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.002
+                },
+                {
+                  "parameter": "Aldicarb",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Microcistina-LR",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001
+                },
+                {
+                  "parameter": "Bifenilos policlorados (PCB)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0005
+                }
+              ]
+            },
+            {
+              "name": "Microbiológicos y parasitológicos",
+              "parameter_type": "Microbiológico",
+              "limits": [
+                {
+                  "parameter": "Coliformes totales",
+                  "operator": "lte",
+                  "unit": "NMP/100 mL",
+                  "max": 50
+                },
+                {
+                  "parameter": "Coliformes termotolerantes",
+                  "operator": "lte",
+                  "unit": "NMP/100 mL",
+                  "max": 20
+                },
+                {
+                  "parameter": "Formas parasitarias",
+                  "operator": "lte",
+                  "unit": "N° organismo/L",
+                  "max": 0
+                },
+                {
+                  "parameter": "Escherichia coli",
+                  "operator": "lte",
+                  "unit": "NMP/100 mL",
+                  "max": 0
+                },
+                {
+                  "parameter": "Vibrio cholerae",
+                  "operator": "absence",
+                  "unit": "Presencia/100 mL",
+                  "value_text": "Ausencia"
+                },
+                {
+                  "parameter": "Organismos de vida libre",
+                  "operator": "lte",
+                  "unit": "N° organismo/L",
+                  "max": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "A2",
+          "name": "Subcategoría A2: Aguas potabilizables con tratamiento convencional",
+          "description": "Subcategoría A2: Aguas potabilizables con tratamiento convencional",
+          "groups": [
+            {
+              "name": "Físicos-químicos",
+              "parameter_type": "Físico-químico",
+              "limits": [
+                {
+                  "parameter": "Aceites y grasas",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1.7
+                },
+                {
+                  "parameter": "Cianuro libre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.2
+                },
+                {
+                  "parameter": "Cloruros",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 250
+                },
+                {
+                  "parameter": "Color",
+                  "operator": "lte",
+                  "unit": "UCV",
+                  "max": 100,
+                  "notes": "100 para aguas claras; sin cambio anormal para aguas con coloración natural."
+                },
+                {
+                  "parameter": "Conductividad",
+                  "operator": "lte",
+                  "unit": "µS/cm",
+                  "max": 1600
+                },
+                {
+                  "parameter": "Demanda bioquímica de oxígeno (DBO5)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5
+                },
+                {
+                  "parameter": "Demanda química de oxígeno (DQO)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 20
+                },
+                {
+                  "parameter": "Fósforo total",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.15
+                },
+                {
+                  "parameter": "Materiales flotantes de origen antropogénico",
+                  "operator": "absence",
+                  "unit": "—",
+                  "value_text": "Ausencia de material flotante de origen antrópico"
+                },
+                {
+                  "parameter": "Nitratos",
+                  "operator": "lte",
+                  "unit": "mg NO3/L",
+                  "max": 50,
+                  "basis": "NO3"
+                },
+                {
+                  "parameter": "Nitritos",
+                  "operator": "lte",
+                  "unit": "mg NO2/L",
+                  "max": 3,
+                  "basis": "NO2"
+                },
+                {
+                  "parameter": "Amoniaco- N",
+                  "operator": "lte",
+                  "unit": "mg N/L",
+                  "max": 1.5,
+                  "basis": "N"
+                },
+                {
+                  "parameter": "Oxígeno disuelto",
+                  "operator": "gte",
+                  "unit": "mg/L",
+                  "min": 5,
+                  "notes": "Valor mínimo."
+                },
+                {
+                  "parameter": "pH",
+                  "operator": "range",
+                  "unit": "Unidad de pH",
+                  "max": 9.0,
+                  "min": 5.5
+                },
+                {
+                  "parameter": "Sólidos disueltos totales",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1000
+                },
+                {
+                  "parameter": "Sulfatos",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 500
+                },
+                {
+                  "parameter": "Temperatura",
+                  "operator": "variation",
+                  "unit": "°C",
+                  "max": 3,
+                  "notes": "Δ 3 °C."
+                },
+                {
+                  "parameter": "Turbiedad",
+                  "operator": "lte",
+                  "unit": "UNT",
+                  "max": 100
+                }
+              ]
+            },
+            {
+              "name": "Inorgánicos",
+              "parameter_type": "Inorgánico",
+              "limits": [
+                {
+                  "parameter": "Aluminio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5
+                },
+                {
+                  "parameter": "Antimonio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.02
+                },
+                {
+                  "parameter": "Arsénico",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Bario",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1
+                },
+                {
+                  "parameter": "Berilio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.04
+                },
+                {
+                  "parameter": "Boro",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 2.4
+                },
+                {
+                  "parameter": "Cadmio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.005
+                },
+                {
+                  "parameter": "Cobre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 2
+                },
+                {
+                  "parameter": "Cromo total",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Hierro",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1
+                },
+                {
+                  "parameter": "Manganeso",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.4
+                },
+                {
+                  "parameter": "Mercurio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.002
+                },
+                {
+                  "parameter": "Plomo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Selenio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.04
+                },
+                {
+                  "parameter": "Uranio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.02
+                },
+                {
+                  "parameter": "Zinc",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5
+                }
+              ]
+            },
+            {
+              "name": "Orgánicos",
+              "parameter_type": "Orgánico",
+              "limits": [
+                {
+                  "parameter": "Hidrocarburos totales de petróleo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.2
+                },
+                {
+                  "parameter": "Trihalometanos totales",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1.0,
+                  "notes": "Suma de cocientes ≤ 1."
+                },
+                {
+                  "parameter": "1,1,1-Tricloroetano",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.2
+                },
+                {
+                  "parameter": "1,2-Dicloroetano",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.03
+                },
+                {
+                  "parameter": "Hexaclorobutadieno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0006
+                },
+                {
+                  "parameter": "Tetracloruro de carbono",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.004
+                },
+                {
+                  "parameter": "Tricloroeteno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.07
+                },
+                {
+                  "parameter": "Benceno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Etilbenceno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.3
+                },
+                {
+                  "parameter": "Tolueno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.7
+                },
+                {
+                  "parameter": "Xilenos",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.5
+                },
+                {
+                  "parameter": "Benzo(a)pireno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0007
+                },
+                {
+                  "parameter": "Pentaclorofenol (PCP)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.009
+                },
+                {
+                  "parameter": "Malatión",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0001
+                },
+                {
+                  "parameter": "Aldrín + Dieldrín",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3e-05
+                },
+                {
+                  "parameter": "Clordano",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0002
+                },
+                {
+                  "parameter": "DDT",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001
+                },
+                {
+                  "parameter": "Endrin",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0006
+                },
+                {
+                  "parameter": "Heptacloro + Heptacloro Epóxido",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3e-05
+                },
+                {
+                  "parameter": "Lindano",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.002
+                },
+                {
+                  "parameter": "Aldicarb",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Microcistina-LR",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001
+                },
+                {
+                  "parameter": "Bifenilos policlorados (PCB)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0005
+                }
+              ]
+            },
+            {
+              "name": "Microbiológicos y parasitológicos",
+              "parameter_type": "Microbiológico",
+              "limits": [
+                {
+                  "parameter": "Coliformes termotolerantes",
+                  "operator": "lte",
+                  "unit": "NMP/100 mL",
+                  "max": 2000
+                },
+                {
+                  "parameter": "Vibrio cholerae",
+                  "operator": "absence",
+                  "unit": "Presencia/100 mL",
+                  "value_text": "Ausencia"
+                },
+                {
+                  "parameter": "Organismos de vida libre",
+                  "operator": "lt",
+                  "unit": "N° organismo/L",
+                  "max": 5000000,
+                  "notes": "<5x10^6."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "A3",
+          "name": "Subcategoría A3: Aguas potabilizables con tratamiento avanzado",
+          "description": "Subcategoría A3: Aguas potabilizables con tratamiento avanzado",
+          "groups": [
+            {
+              "name": "Físicos-químicos",
+              "parameter_type": "Físico-químico",
+              "limits": [
+                {
+                  "parameter": "Aceites y grasas",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1.7
+                },
+                {
+                  "parameter": "Cianuro libre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.2
+                },
+                {
+                  "parameter": "Cloruros",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 250
+                },
+                {
+                  "parameter": "Demanda bioquímica de oxígeno (DBO5)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 10
+                },
+                {
+                  "parameter": "Demanda química de oxígeno (DQO)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 30
+                },
+                {
+                  "parameter": "Fósforo total",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.15
+                },
+                {
+                  "parameter": "Materiales flotantes de origen antropogénico",
+                  "operator": "absence",
+                  "unit": "—",
+                  "value_text": "Ausencia de material flotante de origen antrópico"
+                },
+                {
+                  "parameter": "Nitratos",
+                  "operator": "lte",
+                  "unit": "mg NO3/L",
+                  "max": 50,
+                  "basis": "NO3"
+                },
+                {
+                  "parameter": "Oxígeno disuelto",
+                  "operator": "gte",
+                  "unit": "mg/L",
+                  "min": 4,
+                  "notes": "Valor mínimo."
+                },
+                {
+                  "parameter": "pH",
+                  "operator": "range",
+                  "unit": "Unidad de pH",
+                  "max": 9.0,
+                  "min": 5.5
+                },
+                {
+                  "parameter": "Sólidos disueltos totales",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1500
+                }
+              ]
+            },
+            {
+              "name": "Inorgánicos",
+              "parameter_type": "Inorgánico",
+              "limits": [
+                {
+                  "parameter": "Aluminio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5
+                },
+                {
+                  "parameter": "Antimonio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.02
+                },
+                {
+                  "parameter": "Arsénico",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.15
+                },
+                {
+                  "parameter": "Berilio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                },
+                {
+                  "parameter": "Boro",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 2.4
+                },
+                {
+                  "parameter": "Cadmio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Cobre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 2
+                },
+                {
+                  "parameter": "Cromo total",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Hierro",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5
+                },
+                {
+                  "parameter": "Manganeso",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.5
+                },
+                {
+                  "parameter": "Mercurio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.002
+                },
+                {
+                  "parameter": "Plomo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Selenio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Uranio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.02
+                },
+                {
+                  "parameter": "Zinc",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5
+                }
+              ]
+            },
+            {
+              "name": "Orgánicos",
+              "parameter_type": "Orgánico",
+              "limits": [
+                {
+                  "parameter": "Hidrocarburos totales de petróleo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1.0
+                },
+                {
+                  "parameter": "Trihalometanos totales",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1.0,
+                  "notes": "Suma de cocientes ≤ 1."
+                }
+              ]
+            },
+            {
+              "name": "Microbiológicos y parasitológicos",
+              "parameter_type": "Microbiológico",
+              "limits": [
+                {
+                  "parameter": "Coliformes termotolerantes",
+                  "operator": "lte",
+                  "unit": "NMP/100 mL",
+                  "max": 20000
+                },
+                {
+                  "parameter": "Vibrio cholerae",
+                  "operator": "absence",
+                  "unit": "Presencia/100 mL",
+                  "value_text": "Ausencia"
+                },
+                {
+                  "parameter": "Organismos de vida libre",
+                  "operator": "lt",
+                  "unit": "N° organismo/L",
+                  "max": 5000000,
+                  "notes": "<5x10^6."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "B1",
+          "name": "Subcategoría B1: Recreación de contacto primario",
+          "description": "Subcategoría B1: Recreación de contacto primario",
+          "groups": [
+            {
+              "name": "Físicos-químicos",
+              "parameter_type": "Físico-químico",
+              "limits": [
+                {
+                  "parameter": "Aceites y grasas",
+                  "operator": "absence",
+                  "unit": "—",
+                  "value_text": "Ausencia de película visible"
+                },
+                {
+                  "parameter": "Cianuro libre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.022
+                },
+                {
+                  "parameter": "Cianuro Wad",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.08
+                },
+                {
+                  "parameter": "Color",
+                  "operator": "eq",
+                  "unit": "—",
+                  "value_text": "Sin cambio normal"
+                },
+                {
+                  "parameter": "Demanda bioquímica de oxígeno (DBO5)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5
+                },
+                {
+                  "parameter": "Demanda química de oxígeno (DQO)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 30
+                },
+                {
+                  "parameter": "Detergentes (SAAM)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.5
+                },
+                {
+                  "parameter": "Materiales flotantes de origen antropogénico",
+                  "operator": "absence",
+                  "unit": "—",
+                  "value_text": "Ausencia de material flotante"
+                },
+                {
+                  "parameter": "Nitratos",
+                  "operator": "lte",
+                  "unit": "mg NO3-N/L",
+                  "max": 10,
+                  "basis": "NO3-N"
+                },
+                {
+                  "parameter": "Nitritos",
+                  "operator": "lte",
+                  "unit": "mg NO2-N/L",
+                  "max": 1,
+                  "basis": "NO2-N"
+                },
+                {
+                  "parameter": "Olor",
+                  "operator": "eq",
+                  "unit": "—",
+                  "value_text": "Aceptable"
+                },
+                {
+                  "parameter": "Oxígeno disuelto",
+                  "operator": "gte",
+                  "unit": "mg/L",
+                  "min": 5,
+                  "notes": "Valor mínimo."
+                },
+                {
+                  "parameter": "pH",
+                  "operator": "range",
+                  "unit": "Unidad de pH",
+                  "max": 9.0,
+                  "min": 6.0
+                },
+                {
+                  "parameter": "Sulfuros",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Turbiedad",
+                  "operator": "lte",
+                  "unit": "UNT",
+                  "max": 100
+                }
+              ]
+            },
+            {
+              "name": "Inorgánicos",
+              "parameter_type": "Inorgánico",
+              "limits": [
+                {
+                  "parameter": "Aluminio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.2
+                },
+                {
+                  "parameter": "Antimonio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.006
+                },
+                {
+                  "parameter": "Arsénico",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Bario",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.7
+                },
+                {
+                  "parameter": "Berilio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.04
+                },
+                {
+                  "parameter": "Boro",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.5
+                },
+                {
+                  "parameter": "Cadmio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Cobre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 2
+                },
+                {
+                  "parameter": "Cromo total",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Cromo VI",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Hierro",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.3
+                },
+                {
+                  "parameter": "Manganeso",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                },
+                {
+                  "parameter": "Mercurio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001
+                },
+                {
+                  "parameter": "Níquel",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.02
+                },
+                {
+                  "parameter": "Plata",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Plomo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Selenio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Uranio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.02
+                },
+                {
+                  "parameter": "Vanadio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                },
+                {
+                  "parameter": "Zinc",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3
+                }
+              ]
+            },
+            {
+              "name": "Microbiológicos y parasitológicos",
+              "parameter_type": "Microbiológico",
+              "limits": [
+                {
+                  "parameter": "Coliformes termotolerantes",
+                  "operator": "lte",
+                  "unit": "NMP/100 mL",
+                  "max": 200
+                },
+                {
+                  "parameter": "Escherichia coli",
+                  "operator": "absence",
+                  "unit": "NMP/100 mL",
+                  "value_text": "Ausencia"
+                },
+                {
+                  "parameter": "Formas parasitarias",
+                  "operator": "lte",
+                  "unit": "N° organismo/L",
+                  "max": 0
+                },
+                {
+                  "parameter": "Giardia duodenalis",
+                  "operator": "absence",
+                  "unit": "N° organismo/L",
+                  "value_text": "Ausencia"
+                },
+                {
+                  "parameter": "Enterococos intestinales",
+                  "operator": "lte",
+                  "unit": "NMP/100 mL",
+                  "max": 200
+                },
+                {
+                  "parameter": "Salmonella spp",
+                  "operator": "lte",
+                  "unit": "Presencia/100 mL",
+                  "max": 0
+                },
+                {
+                  "parameter": "Vibrio cholerae",
+                  "operator": "absence",
+                  "unit": "Presencia/100 mL",
+                  "value_text": "Ausencia"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "B2",
+          "name": "Subcategoría B2: Recreación de contacto secundario",
+          "description": "Subcategoría B2: Recreación de contacto secundario",
+          "groups": [
+            {
+              "name": "Físicos-químicos",
+              "parameter_type": "Físico-químico",
+              "limits": [
+                {
+                  "parameter": "Cianuro libre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.022
+                },
+                {
+                  "parameter": "Color",
+                  "operator": "eq",
+                  "unit": "—",
+                  "value_text": "Sin cambio normal"
+                },
+                {
+                  "parameter": "Demanda bioquímica de oxígeno (DBO5)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 10
+                },
+                {
+                  "parameter": "Demanda química de oxígeno (DQO)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 50
+                },
+                {
+                  "parameter": "Detergentes (SAAM)",
+                  "operator": "eq",
+                  "unit": "—",
+                  "value_text": "Ausencia de espuma persistente"
+                },
+                {
+                  "parameter": "Materiales flotantes de origen antropogénico",
+                  "operator": "absence",
+                  "unit": "—",
+                  "value_text": "Ausencia de material flotante"
+                },
+                {
+                  "parameter": "Oxígeno disuelto",
+                  "operator": "gte",
+                  "unit": "mg/L",
+                  "min": 4,
+                  "notes": "Valor mínimo."
+                }
+              ]
+            },
+            {
+              "name": "Inorgánicos",
+              "parameter_type": "Inorgánico",
+              "limits": [
+                {
+                  "parameter": "Plata",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Uranio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.02
+                },
+                {
+                  "parameter": "Vanadio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                }
+              ]
+            },
+            {
+              "name": "Microbiológicos y parasitológicos",
+              "parameter_type": "Microbiológico",
+              "limits": [
+                {
+                  "parameter": "Coliformes termotolerantes",
+                  "operator": "lte",
+                  "unit": "NMP/100 mL",
+                  "max": 1000
+                },
+                {
+                  "parameter": "Escherichia coli",
+                  "operator": "absence",
+                  "unit": "NMP/100 mL",
+                  "value_text": "Ausencia"
+                },
+                {
+                  "parameter": "Giardia duodenalis",
+                  "operator": "absence",
+                  "unit": "N° organismo/L",
+                  "value_text": "Ausencia"
+                },
+                {
+                  "parameter": "Salmonella spp",
+                  "operator": "lte",
+                  "unit": "Presencia/100 mL",
+                  "max": 0
+                },
+                {
+                  "parameter": "Vibrio cholerae",
+                  "operator": "absence",
+                  "unit": "Presencia/100 mL",
+                  "value_text": "Ausencia"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2",
+      "name": "Categoría 2: Extracción, cultivo y otras actividades marino costeras y continentales",
+      "description": "Aguas marino costeras y continentales para extracción y cultivo de especies hidrobiológicas y actividades portuarias.",
+      "subcategories": [
+        {
+          "code": "C1",
+          "name": "Subcategoría C1: Extracción y cultivo de moluscos, equinodermos y tunicados",
+          "description": "Subcategoría C1: Extracción y cultivo de moluscos, equinodermos y tunicados",
+          "groups": [
+            {
+              "name": "Físicos-químicos",
+              "parameter_type": "Físico-químico",
+              "limits": [
+                {
+                  "parameter": "Aceites y grasas",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1.0
+                },
+                {
+                  "parameter": "Cianuro Wad",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.004
+                },
+                {
+                  "parameter": "Color",
+                  "operator": "lte",
+                  "unit": "UCV",
+                  "max": 100,
+                  "notes": "100 para aguas claras; sin cambio anormal para aguas con coloración natural."
+                },
+                {
+                  "parameter": "Materiales flotantes de origen antropogénico",
+                  "operator": "absence",
+                  "unit": "—",
+                  "value_text": "Ausencia de material flotante"
+                },
+                {
+                  "parameter": "Fósforo total",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.062
+                },
+                {
+                  "parameter": "Nitratos",
+                  "operator": "lte",
+                  "unit": "mg NO3/L",
+                  "max": 16,
+                  "basis": "NO3"
+                },
+                {
+                  "parameter": "Oxígeno disuelto",
+                  "operator": "gte",
+                  "unit": "mg/L",
+                  "min": 4,
+                  "notes": "Valor mínimo."
+                },
+                {
+                  "parameter": "pH",
+                  "operator": "range",
+                  "unit": "Unidad de pH",
+                  "max": 8.5,
+                  "min": 7.0
+                },
+                {
+                  "parameter": "Sólidos suspendidos totales",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 80
+                },
+                {
+                  "parameter": "Sulfuros",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Temperatura",
+                  "operator": "variation",
+                  "unit": "°C",
+                  "max": 3,
+                  "notes": "Δ 3 °C."
+                }
+              ]
+            },
+            {
+              "name": "Inorgánicos",
+              "parameter_type": "Inorgánico",
+              "limits": [
+                {
+                  "parameter": "Amoniaco total",
+                  "operator": "special",
+                  "unit": "mg NH3/L",
+                  "notes": "Aplicar Tabla N° 1 de amoniaco total en función de pH y temperatura.",
+                  "special_rule": "ammonia_eca_freshwater"
+                },
+                {
+                  "parameter": "Antimonio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.64
+                },
+                {
+                  "parameter": "Arsénico",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Boro",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5
+                },
+                {
+                  "parameter": "Cadmio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Cobre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0031
+                },
+                {
+                  "parameter": "Cromo VI",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Mercurio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.00094
+                },
+                {
+                  "parameter": "Níquel",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0082
+                },
+                {
+                  "parameter": "Plomo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0081
+                },
+                {
+                  "parameter": "Selenio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.071
+                },
+                {
+                  "parameter": "Zinc",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.081
+                }
+              ]
+            },
+            {
+              "name": "Orgánicos",
+              "parameter_type": "Orgánico",
+              "limits": [
+                {
+                  "parameter": "Hidrocarburos totales de petróleo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.007,
+                  "notes": "Fracción aromática."
+                },
+                {
+                  "parameter": "Bifenilos policlorados (PCB)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3e-05
+                },
+                {
+                  "parameter": "Hidrocarburos de petróleo",
+                  "operator": "eq",
+                  "unit": "—",
+                  "value_text": "No visible"
+                }
+              ]
+            },
+            {
+              "name": "Microbiológico",
+              "parameter_type": "Microbiológico",
+              "limits": [
+                {
+                  "parameter": "Coliformes termotolerantes",
+                  "operator": "lte",
+                  "unit": "NMP/100 mL",
+                  "max": 14,
+                  "notes": "Área aprobada: ≤14 NMP/100 mL.",
+                  "condition": "Área aprobada"
+                },
+                {
+                  "parameter": "Coliformes termotolerantes",
+                  "operator": "lte",
+                  "unit": "NMP/100 mL",
+                  "max": 88,
+                  "notes": "Área restringida: ≤88 NMP/100 mL.",
+                  "condition": "Área restringida"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "C2",
+          "name": "Subcategoría C2: Extracción y cultivo de otras especies hidrobiológicas",
+          "description": "Subcategoría C2: Extracción y cultivo de otras especies hidrobiológicas",
+          "groups": [
+            {
+              "name": "Físicos-químicos",
+              "parameter_type": "Físico-químico",
+              "limits": [
+                {
+                  "parameter": "Aceites y grasas",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1.0
+                },
+                {
+                  "parameter": "Cianuro Wad",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.004
+                },
+                {
+                  "parameter": "Color",
+                  "operator": "lte",
+                  "unit": "UCV",
+                  "max": 100,
+                  "notes": "100 para aguas claras."
+                },
+                {
+                  "parameter": "Materiales flotantes de origen antropogénico",
+                  "operator": "absence",
+                  "unit": "—",
+                  "value_text": "Ausencia de material flotante"
+                },
+                {
+                  "parameter": "Demanda bioquímica de oxígeno (DBO5)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 10
+                },
+                {
+                  "parameter": "Fósforo total",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.062
+                },
+                {
+                  "parameter": "Nitratos",
+                  "operator": "lte",
+                  "unit": "mg NO3/L",
+                  "max": 16,
+                  "basis": "NO3"
+                },
+                {
+                  "parameter": "Oxígeno disuelto",
+                  "operator": "gte",
+                  "unit": "mg/L",
+                  "min": 3,
+                  "notes": "Valor mínimo."
+                },
+                {
+                  "parameter": "pH",
+                  "operator": "range",
+                  "unit": "Unidad de pH",
+                  "max": 8.5,
+                  "min": 6.8
+                },
+                {
+                  "parameter": "Sólidos suspendidos totales",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 60
+                },
+                {
+                  "parameter": "Sulfuros",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Temperatura",
+                  "operator": "variation",
+                  "unit": "°C",
+                  "max": 3,
+                  "notes": "Δ 3 °C."
+                }
+              ]
+            },
+            {
+              "name": "Inorgánicos",
+              "parameter_type": "Inorgánico",
+              "limits": [
+                {
+                  "parameter": "Amoniaco total",
+                  "operator": "special",
+                  "unit": "mg NH3/L",
+                  "special_rule": "ammonia_eca_freshwater"
+                },
+                {
+                  "parameter": "Antimonio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.64
+                },
+                {
+                  "parameter": "Arsénico",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Boro",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5
+                },
+                {
+                  "parameter": "Cadmio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Cobre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Cromo VI",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Mercurio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0001
+                },
+                {
+                  "parameter": "Níquel",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                },
+                {
+                  "parameter": "Plomo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0081
+                },
+                {
+                  "parameter": "Selenio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.071
+                },
+                {
+                  "parameter": "Zinc",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.081
+                }
+              ]
+            },
+            {
+              "name": "Orgánicos",
+              "parameter_type": "Orgánico",
+              "limits": [
+                {
+                  "parameter": "Hidrocarburos totales de petróleo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.007,
+                  "notes": "Fracción aromática."
+                },
+                {
+                  "parameter": "Bifenilos policlorados (PCB)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3e-05
+                },
+                {
+                  "parameter": "Hidrocarburos de petróleo",
+                  "operator": "eq",
+                  "unit": "—",
+                  "value_text": "No visible"
+                }
+              ]
+            },
+            {
+              "name": "Microbiológico",
+              "parameter_type": "Microbiológico",
+              "limits": [
+                {
+                  "parameter": "Coliformes termotolerantes",
+                  "operator": "lte",
+                  "unit": "NMP/100 mL",
+                  "max": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "C3",
+          "name": "Subcategoría C3: Actividades marino portuarias, industriales o de saneamiento",
+          "description": "Subcategoría C3: Actividades marino portuarias, industriales o de saneamiento",
+          "groups": [
+            {
+              "name": "Físicos-químicos",
+              "parameter_type": "Físico-químico",
+              "limits": [
+                {
+                  "parameter": "Aceites y grasas",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 2.0
+                },
+                {
+                  "parameter": "Demanda bioquímica de oxígeno (DBO5)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 10
+                },
+                {
+                  "parameter": "Oxígeno disuelto",
+                  "operator": "gte",
+                  "unit": "mg/L",
+                  "min": 2.5,
+                  "notes": "Valor mínimo."
+                },
+                {
+                  "parameter": "pH",
+                  "operator": "range",
+                  "unit": "Unidad de pH",
+                  "max": 8.5,
+                  "min": 6.8
+                },
+                {
+                  "parameter": "Sólidos suspendidos totales",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 70
+                },
+                {
+                  "parameter": "Sulfuros",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Temperatura",
+                  "operator": "variation",
+                  "unit": "°C",
+                  "max": 3,
+                  "notes": "Δ 3 °C."
+                }
+              ]
+            },
+            {
+              "name": "Inorgánicos",
+              "parameter_type": "Inorgánico",
+              "limits": [
+                {
+                  "parameter": "Amoniaco total",
+                  "operator": "special",
+                  "unit": "mg NH3/L",
+                  "special_rule": "ammonia_eca_freshwater"
+                },
+                {
+                  "parameter": "Antimonio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.64
+                },
+                {
+                  "parameter": "Arsénico",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Cobre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Cromo VI",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Mercurio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0018
+                },
+                {
+                  "parameter": "Níquel",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.074
+                },
+                {
+                  "parameter": "Plomo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.03
+                },
+                {
+                  "parameter": "Zinc",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.12
+                }
+              ]
+            },
+            {
+              "name": "Orgánicos",
+              "parameter_type": "Orgánico",
+              "limits": [
+                {
+                  "parameter": "Hidrocarburos totales de petróleo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.01,
+                  "notes": "Fracción aromática."
+                },
+                {
+                  "parameter": "Bifenilos policlorados (PCB)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3e-05
+                },
+                {
+                  "parameter": "Hidrocarburos de petróleo",
+                  "operator": "eq",
+                  "unit": "—",
+                  "value_text": "No visible"
+                }
+              ]
+            },
+            {
+              "name": "Microbiológico",
+              "parameter_type": "Microbiológico",
+              "limits": [
+                {
+                  "parameter": "Coliformes termotolerantes",
+                  "operator": "lte",
+                  "unit": "NMP/100 mL",
+                  "max": 1000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "C4",
+          "name": "Subcategoría C4: Extracción y cultivo de especies hidrobiológicas en lagos o lagunas",
+          "description": "Subcategoría C4: Extracción y cultivo de especies hidrobiológicas en lagos o lagunas",
+          "groups": [
+            {
+              "name": "Físicos-químicos",
+              "parameter_type": "Físico-químico",
+              "limits": [
+                {
+                  "parameter": "Aceites y grasas",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1.0
+                },
+                {
+                  "parameter": "Cianuro Wad",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0052
+                },
+                {
+                  "parameter": "Color",
+                  "operator": "lte",
+                  "unit": "UCV",
+                  "max": 100,
+                  "notes": "100 para aguas claras."
+                },
+                {
+                  "parameter": "Materiales flotantes de origen antropogénico",
+                  "operator": "absence",
+                  "unit": "—",
+                  "value_text": "Ausencia de material flotante"
+                },
+                {
+                  "parameter": "Demanda bioquímica de oxígeno (DBO5)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 10
+                },
+                {
+                  "parameter": "Fósforo total",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.025
+                },
+                {
+                  "parameter": "Nitratos",
+                  "operator": "lte",
+                  "unit": "mg NO3/L",
+                  "max": 13,
+                  "basis": "NO3"
+                },
+                {
+                  "parameter": "Oxígeno disuelto",
+                  "operator": "gte",
+                  "unit": "mg/L",
+                  "min": 5,
+                  "notes": "Valor mínimo."
+                },
+                {
+                  "parameter": "pH",
+                  "operator": "range",
+                  "unit": "Unidad de pH",
+                  "max": 9.0,
+                  "min": 6.0
+                },
+                {
+                  "parameter": "Sulfuros",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Temperatura",
+                  "operator": "variation",
+                  "unit": "°C",
+                  "max": 3,
+                  "notes": "Δ 3 °C."
+                }
+              ]
+            },
+            {
+              "name": "Inorgánicos",
+              "parameter_type": "Inorgánico",
+              "limits": [
+                {
+                  "parameter": "Amoniaco total",
+                  "operator": "special",
+                  "unit": "mg NH3/L",
+                  "special_rule": "ammonia_eca_freshwater"
+                },
+                {
+                  "parameter": "Arsénico",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                },
+                {
+                  "parameter": "Boro",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.75
+                },
+                {
+                  "parameter": "Cadmio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Cobre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.2
+                },
+                {
+                  "parameter": "Cromo VI",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                },
+                {
+                  "parameter": "Mercurio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.00077
+                },
+                {
+                  "parameter": "Níquel",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.052
+                },
+                {
+                  "parameter": "Plomo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0025
+                },
+                {
+                  "parameter": "Selenio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.005
+                },
+                {
+                  "parameter": "Talio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0008
+                },
+                {
+                  "parameter": "Zinc",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1.0
+                }
+              ]
+            },
+            {
+              "name": "Orgánicos",
+              "parameter_type": "Orgánico",
+              "limits": [
+                {
+                  "parameter": "Bifenilos policlorados (PCB)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1.4e-05
+                }
+              ]
+            },
+            {
+              "name": "Microbiológico",
+              "parameter_type": "Microbiológico",
+              "limits": [
+                {
+                  "parameter": "Coliformes termotolerantes",
+                  "operator": "lte",
+                  "unit": "NMP/100 mL",
+                  "max": 200
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3",
+      "name": "Categoría 3: Riego de vegetales y bebida de animales",
+      "description": "Aguas para riego de vegetales y para bebida de animales.",
+      "subcategories": [
+        {
+          "code": "D1-NR",
+          "name": "Subcategoría D1: Riego de vegetales - agua para riego no restringido",
+          "description": "Subcategoría D1: Riego de vegetales - agua para riego no restringido",
+          "groups": [
+            {
+              "name": "Físicos-químicos",
+              "parameter_type": "Físico-químico",
+              "limits": [
+                {
+                  "parameter": "Aceites y grasas",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5
+                },
+                {
+                  "parameter": "Bicarbonatos",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 518
+                },
+                {
+                  "parameter": "Cianuro Wad",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                },
+                {
+                  "parameter": "Cloruros",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 500
+                },
+                {
+                  "parameter": "Color",
+                  "operator": "lte",
+                  "unit": "UCV",
+                  "max": 100,
+                  "notes": "100 para aguas claras."
+                },
+                {
+                  "parameter": "Conductividad",
+                  "operator": "lte",
+                  "unit": "µS/cm",
+                  "max": 2500
+                },
+                {
+                  "parameter": "Demanda bioquímica de oxígeno (DBO5)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 15
+                },
+                {
+                  "parameter": "Demanda química de oxígeno (DQO)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 40
+                },
+                {
+                  "parameter": "Detergentes (SAAM)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.2
+                },
+                {
+                  "parameter": "Fenoles",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.002
+                },
+                {
+                  "parameter": "Fluoruros",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1
+                },
+                {
+                  "parameter": "Nitratos + Nitritos",
+                  "operator": "lte",
+                  "unit": "mg NO3-N/L",
+                  "max": 100,
+                  "basis": "N"
+                },
+                {
+                  "parameter": "Nitritos",
+                  "operator": "lte",
+                  "unit": "mg NO2-N/L",
+                  "max": 10,
+                  "basis": "NO2-N"
+                },
+                {
+                  "parameter": "Oxígeno disuelto",
+                  "operator": "gte",
+                  "unit": "mg/L",
+                  "min": 4,
+                  "notes": "Valor mínimo."
+                },
+                {
+                  "parameter": "pH",
+                  "operator": "range",
+                  "unit": "Unidad de pH",
+                  "max": 8.5,
+                  "min": 6.5
+                },
+                {
+                  "parameter": "Sulfatos",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1000
+                },
+                {
+                  "parameter": "Temperatura",
+                  "operator": "variation",
+                  "unit": "°C",
+                  "max": 3,
+                  "notes": "Δ 3 °C."
+                },
+                {
+                  "parameter": "Aluminio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5
+                }
+              ]
+            },
+            {
+              "name": "Inorgánicos",
+              "parameter_type": "Inorgánico",
+              "limits": [
+                {
+                  "parameter": "Arsénico",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                },
+                {
+                  "parameter": "Bario",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.7
+                },
+                {
+                  "parameter": "Berilio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                },
+                {
+                  "parameter": "Boro",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1
+                },
+                {
+                  "parameter": "Cadmio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Cobre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.2
+                },
+                {
+                  "parameter": "Cobalto",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Cromo total",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                },
+                {
+                  "parameter": "Hierro",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5
+                },
+                {
+                  "parameter": "Litio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 2.5
+                },
+                {
+                  "parameter": "Manganeso",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.2
+                },
+                {
+                  "parameter": "Mercurio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001
+                },
+                {
+                  "parameter": "Níquel",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.2
+                },
+                {
+                  "parameter": "Plomo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Selenio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.02
+                },
+                {
+                  "parameter": "Zinc",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 2
+                }
+              ]
+            },
+            {
+              "name": "Orgánicos",
+              "parameter_type": "Orgánico",
+              "limits": [
+                {
+                  "parameter": "Bifenilos policlorados (PCB)",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 0.04
+                },
+                {
+                  "parameter": "Paratión",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 35
+                },
+                {
+                  "parameter": "Aldrín",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 0.004
+                },
+                {
+                  "parameter": "Clordano",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 0.006
+                },
+                {
+                  "parameter": "DDT",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 0.001
+                },
+                {
+                  "parameter": "Dieldrín",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 0.5
+                },
+                {
+                  "parameter": "Endosulfán",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Endrin",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 0.004
+                },
+                {
+                  "parameter": "Heptacloro y Heptacloro Epóxido",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Lindano",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 4
+                },
+                {
+                  "parameter": "Aldicarb",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 1
+                }
+              ]
+            },
+            {
+              "name": "Microbiológico",
+              "parameter_type": "Microbiológico",
+              "limits": [
+                {
+                  "parameter": "Coliformes termotolerantes",
+                  "operator": "lte",
+                  "unit": "NMP/100 mL",
+                  "max": 1000,
+                  "condition": "Riego no restringido"
+                },
+                {
+                  "parameter": "Escherichia coli",
+                  "operator": "lte",
+                  "unit": "NMP/100 mL",
+                  "max": 1000,
+                  "condition": "Riego no restringido"
+                },
+                {
+                  "parameter": "Huevos de helmintos",
+                  "operator": "lte",
+                  "unit": "Huevo/L",
+                  "max": 1,
+                  "condition": "Riego no restringido"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "D1-R",
+          "name": "Subcategoría D1: Riego de vegetales - agua para riego restringido",
+          "description": "Subcategoría D1: Riego de vegetales - agua para riego restringido",
+          "groups": [
+            {
+              "name": "Físicos-químicos",
+              "parameter_type": "Físico-químico",
+              "limits": [
+                {
+                  "parameter": "Aceites y grasas",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5
+                },
+                {
+                  "parameter": "Bicarbonatos",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 518
+                },
+                {
+                  "parameter": "Cianuro Wad",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                },
+                {
+                  "parameter": "Cloruros",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 500
+                },
+                {
+                  "parameter": "Color",
+                  "operator": "lte",
+                  "unit": "UCV",
+                  "max": 100,
+                  "notes": "100 para aguas claras."
+                },
+                {
+                  "parameter": "Conductividad",
+                  "operator": "lte",
+                  "unit": "µS/cm",
+                  "max": 2500
+                },
+                {
+                  "parameter": "Demanda bioquímica de oxígeno (DBO5)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 15
+                },
+                {
+                  "parameter": "Demanda química de oxígeno (DQO)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 40
+                },
+                {
+                  "parameter": "Detergentes (SAAM)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.2
+                },
+                {
+                  "parameter": "Fenoles",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.002
+                },
+                {
+                  "parameter": "Fluoruros",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1
+                },
+                {
+                  "parameter": "Nitratos + Nitritos",
+                  "operator": "lte",
+                  "unit": "mg NO3-N/L",
+                  "max": 100,
+                  "basis": "N"
+                },
+                {
+                  "parameter": "Nitritos",
+                  "operator": "lte",
+                  "unit": "mg NO2-N/L",
+                  "max": 10,
+                  "basis": "NO2-N"
+                },
+                {
+                  "parameter": "Oxígeno disuelto",
+                  "operator": "gte",
+                  "unit": "mg/L",
+                  "min": 4,
+                  "notes": "Valor mínimo."
+                },
+                {
+                  "parameter": "pH",
+                  "operator": "range",
+                  "unit": "Unidad de pH",
+                  "max": 8.5,
+                  "min": 6.5
+                },
+                {
+                  "parameter": "Sulfatos",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1000
+                },
+                {
+                  "parameter": "Temperatura",
+                  "operator": "variation",
+                  "unit": "°C",
+                  "max": 3,
+                  "notes": "Δ 3 °C."
+                },
+                {
+                  "parameter": "Aluminio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5
+                }
+              ]
+            },
+            {
+              "name": "Inorgánicos",
+              "parameter_type": "Inorgánico",
+              "limits": [
+                {
+                  "parameter": "Arsénico",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                },
+                {
+                  "parameter": "Bario",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.7
+                },
+                {
+                  "parameter": "Berilio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                },
+                {
+                  "parameter": "Boro",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1
+                },
+                {
+                  "parameter": "Cadmio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Cobre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.2
+                },
+                {
+                  "parameter": "Cobalto",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Cromo total",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                },
+                {
+                  "parameter": "Hierro",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5
+                },
+                {
+                  "parameter": "Litio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 2.5
+                },
+                {
+                  "parameter": "Manganeso",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.2
+                },
+                {
+                  "parameter": "Mercurio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001
+                },
+                {
+                  "parameter": "Níquel",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.2
+                },
+                {
+                  "parameter": "Plomo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Selenio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.02
+                },
+                {
+                  "parameter": "Zinc",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 2
+                }
+              ]
+            },
+            {
+              "name": "Orgánicos",
+              "parameter_type": "Orgánico",
+              "limits": [
+                {
+                  "parameter": "Bifenilos policlorados (PCB)",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 0.04
+                },
+                {
+                  "parameter": "Paratión",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 35
+                },
+                {
+                  "parameter": "Aldrín",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 0.004
+                },
+                {
+                  "parameter": "Clordano",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 0.006
+                },
+                {
+                  "parameter": "DDT",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 0.001
+                },
+                {
+                  "parameter": "Dieldrín",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 0.5
+                },
+                {
+                  "parameter": "Endosulfán",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Endrin",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 0.004
+                },
+                {
+                  "parameter": "Heptacloro y Heptacloro Epóxido",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Lindano",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 4
+                },
+                {
+                  "parameter": "Aldicarb",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 1
+                }
+              ]
+            },
+            {
+              "name": "Microbiológico",
+              "parameter_type": "Microbiológico",
+              "limits": [
+                {
+                  "parameter": "Coliformes termotolerantes",
+                  "operator": "lte",
+                  "unit": "NMP/100 mL",
+                  "max": 2000,
+                  "condition": "Riego restringido"
+                },
+                {
+                  "parameter": "Huevos de helmintos",
+                  "operator": "lte",
+                  "unit": "Huevo/L",
+                  "max": 1,
+                  "condition": "Riego restringido"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "D2",
+          "name": "Subcategoría D2: Bebida de animales",
+          "description": "Subcategoría D2: Bebida de animales",
+          "groups": [
+            {
+              "name": "Físicos-químicos",
+              "parameter_type": "Físico-químico",
+              "limits": [
+                {
+                  "parameter": "Aceites y grasas",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 10
+                },
+                {
+                  "parameter": "Cianuro Wad",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                },
+                {
+                  "parameter": "Color",
+                  "operator": "lte",
+                  "unit": "UCV",
+                  "max": 100,
+                  "notes": "100 para aguas claras."
+                },
+                {
+                  "parameter": "Conductividad",
+                  "operator": "lte",
+                  "unit": "µS/cm",
+                  "max": 5000
+                },
+                {
+                  "parameter": "Demanda bioquímica de oxígeno (DBO5)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 15
+                },
+                {
+                  "parameter": "Demanda química de oxígeno (DQO)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 40
+                },
+                {
+                  "parameter": "Detergentes (SAAM)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.5
+                },
+                {
+                  "parameter": "Fenoles",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Nitratos + Nitritos",
+                  "operator": "lte",
+                  "unit": "mg NO3-N/L",
+                  "max": 100,
+                  "basis": "N"
+                },
+                {
+                  "parameter": "Nitritos",
+                  "operator": "lte",
+                  "unit": "mg NO2-N/L",
+                  "max": 10,
+                  "basis": "NO2-N"
+                },
+                {
+                  "parameter": "Oxígeno disuelto",
+                  "operator": "gte",
+                  "unit": "mg/L",
+                  "min": 5,
+                  "notes": "Valor mínimo."
+                },
+                {
+                  "parameter": "pH",
+                  "operator": "range",
+                  "unit": "Unidad de pH",
+                  "max": 8.4,
+                  "min": 6.5
+                },
+                {
+                  "parameter": "Sulfatos",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1000
+                },
+                {
+                  "parameter": "Temperatura",
+                  "operator": "variation",
+                  "unit": "°C",
+                  "max": 3,
+                  "notes": "Δ 3 °C."
+                },
+                {
+                  "parameter": "Aluminio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5
+                }
+              ]
+            },
+            {
+              "name": "Inorgánicos",
+              "parameter_type": "Inorgánico",
+              "limits": [
+                {
+                  "parameter": "Arsénico",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.2
+                },
+                {
+                  "parameter": "Berilio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                },
+                {
+                  "parameter": "Boro",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5
+                },
+                {
+                  "parameter": "Cadmio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Cobre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.5
+                },
+                {
+                  "parameter": "Cobalto",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1
+                },
+                {
+                  "parameter": "Cromo total",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1
+                },
+                {
+                  "parameter": "Litio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 2.5
+                },
+                {
+                  "parameter": "Magnesio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 250
+                },
+                {
+                  "parameter": "Manganeso",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.2
+                },
+                {
+                  "parameter": "Mercurio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Níquel",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1
+                },
+                {
+                  "parameter": "Plomo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Selenio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Zinc",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 24
+                }
+              ]
+            },
+            {
+              "name": "Orgánicos",
+              "parameter_type": "Orgánico",
+              "limits": [
+                {
+                  "parameter": "Bifenilos policlorados (PCB)",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 0.045
+                },
+                {
+                  "parameter": "Paratión",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 35
+                },
+                {
+                  "parameter": "Aldrín",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 0.7
+                },
+                {
+                  "parameter": "Clordano",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 7
+                },
+                {
+                  "parameter": "DDT",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 30
+                },
+                {
+                  "parameter": "Dieldrín",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 0.5
+                },
+                {
+                  "parameter": "Endosulfán",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 0.01
+                },
+                {
+                  "parameter": "Endrin",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 0.2
+                },
+                {
+                  "parameter": "Heptacloro y Heptacloro Epóxido",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 0.03
+                },
+                {
+                  "parameter": "Lindano",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 4
+                },
+                {
+                  "parameter": "Aldicarb",
+                  "operator": "lte",
+                  "unit": "µg/L",
+                  "max": 11
+                }
+              ]
+            },
+            {
+              "name": "Microbiológico",
+              "parameter_type": "Microbiológico",
+              "limits": [
+                {
+                  "parameter": "Coliformes termotolerantes",
+                  "operator": "lte",
+                  "unit": "NMP/100 mL",
+                  "max": 1000
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4",
+      "name": "Categoría 4: Conservación del ambiente acuático",
+      "description": "Aguas destinadas a la conservación de ecosistemas acuáticos.",
+      "subcategories": [
+        {
+          "code": "E1",
+          "name": "Subcategoría E1: Lagunas y lagos",
+          "description": "Subcategoría E1: Lagunas y lagos",
+          "groups": [
+            {
+              "name": "Físicos-químicos",
+              "parameter_type": "Físico-químico",
+              "limits": [
+                {
+                  "parameter": "Aceites y grasas",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5.0,
+                  "notes": "MEH."
+                },
+                {
+                  "parameter": "Cianuro libre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0052
+                },
+                {
+                  "parameter": "Color",
+                  "operator": "lte",
+                  "unit": "UCV",
+                  "max": 20,
+                  "notes": "20 para aguas claras."
+                },
+                {
+                  "parameter": "Clorofila A",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.008
+                },
+                {
+                  "parameter": "Conductividad",
+                  "operator": "lte",
+                  "unit": "µS/cm",
+                  "max": 1000
+                },
+                {
+                  "parameter": "Demanda bioquímica de oxígeno (DBO5)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5
+                },
+                {
+                  "parameter": "Fenoles",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 2.56
+                },
+                {
+                  "parameter": "Fósforo total",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.035
+                },
+                {
+                  "parameter": "Nitratos",
+                  "operator": "lte",
+                  "unit": "mg NO3/L",
+                  "max": 13,
+                  "basis": "NO3"
+                },
+                {
+                  "parameter": "Amoniaco total",
+                  "operator": "special",
+                  "unit": "mg NH3/L",
+                  "special_rule": "ammonia_eca_freshwater"
+                },
+                {
+                  "parameter": "Nitrógeno total",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.315
+                },
+                {
+                  "parameter": "Oxígeno disuelto",
+                  "operator": "gte",
+                  "unit": "mg/L",
+                  "min": 5,
+                  "notes": "Valor mínimo."
+                },
+                {
+                  "parameter": "pH",
+                  "operator": "range",
+                  "unit": "Unidad de pH",
+                  "max": 9.0,
+                  "min": 6.5
+                },
+                {
+                  "parameter": "Sólidos suspendidos totales",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 25
+                },
+                {
+                  "parameter": "Sulfuros",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.002
+                },
+                {
+                  "parameter": "Temperatura",
+                  "operator": "variation",
+                  "unit": "°C",
+                  "max": 3,
+                  "notes": "Δ °C respecto del promedio mensual multianual."
+                }
+              ]
+            },
+            {
+              "name": "Inorgánicos",
+              "parameter_type": "Inorgánico",
+              "limits": [
+                {
+                  "parameter": "Antimonio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.64
+                },
+                {
+                  "parameter": "Arsénico",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.15
+                },
+                {
+                  "parameter": "Bario",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.7
+                },
+                {
+                  "parameter": "Cadmio disuelto",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.00025
+                },
+                {
+                  "parameter": "Cobre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                },
+                {
+                  "parameter": "Cromo VI",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.011
+                },
+                {
+                  "parameter": "Mercurio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0001
+                },
+                {
+                  "parameter": "Níquel",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.052
+                },
+                {
+                  "parameter": "Plomo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0025
+                },
+                {
+                  "parameter": "Selenio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.005
+                },
+                {
+                  "parameter": "Talio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0008
+                },
+                {
+                  "parameter": "Zinc",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.12
+                }
+              ]
+            },
+            {
+              "name": "Orgánicos",
+              "parameter_type": "Orgánico",
+              "limits": [
+                {
+                  "parameter": "Hidrocarburos totales de petróleo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.5
+                },
+                {
+                  "parameter": "Hexaclorobutadieno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0006
+                },
+                {
+                  "parameter": "Benceno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Benzo(a)pireno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0001
+                },
+                {
+                  "parameter": "Antraceno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0004
+                },
+                {
+                  "parameter": "Fluoranteno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001
+                },
+                {
+                  "parameter": "Bifenilos policlorados (PCB)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1.4e-05
+                },
+                {
+                  "parameter": "Malatión",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0001
+                },
+                {
+                  "parameter": "Paratión",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1.3e-05
+                },
+                {
+                  "parameter": "Aldrín",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 4e-06
+                },
+                {
+                  "parameter": "Clordano",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 4.3e-06
+                },
+                {
+                  "parameter": "DDT",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1e-06
+                },
+                {
+                  "parameter": "Dieldrín",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5.6e-05
+                },
+                {
+                  "parameter": "Endosulfán",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5.6e-05
+                },
+                {
+                  "parameter": "Endrin",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3.6e-05
+                },
+                {
+                  "parameter": "Heptacloro",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3.8e-06
+                },
+                {
+                  "parameter": "Heptacloro Epóxido",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3.8e-06
+                },
+                {
+                  "parameter": "Lindano",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.00095
+                },
+                {
+                  "parameter": "Pentaclorofenol (PCP)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001
+                },
+                {
+                  "parameter": "Aldicarb",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001
+                }
+              ]
+            },
+            {
+              "name": "Microbiológico",
+              "parameter_type": "Microbiológico",
+              "limits": [
+                {
+                  "parameter": "Coliformes termotolerantes",
+                  "operator": "lte",
+                  "unit": "NMP/100 mL",
+                  "max": 1000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "E2-CS",
+          "name": "Subcategoría E2: Ríos - Costa y sierra",
+          "description": "Subcategoría E2: Ríos - Costa y sierra",
+          "groups": [
+            {
+              "name": "Físicos-químicos",
+              "parameter_type": "Físico-químico",
+              "limits": [
+                {
+                  "parameter": "Aceites y grasas",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5.0,
+                  "notes": "MEH."
+                },
+                {
+                  "parameter": "Cianuro libre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0052
+                },
+                {
+                  "parameter": "Color",
+                  "operator": "lte",
+                  "unit": "UCV",
+                  "max": 20,
+                  "notes": "20 para aguas claras."
+                },
+                {
+                  "parameter": "Conductividad",
+                  "operator": "lte",
+                  "unit": "µS/cm",
+                  "max": 1000
+                },
+                {
+                  "parameter": "Demanda bioquímica de oxígeno (DBO5)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 10
+                },
+                {
+                  "parameter": "Fenoles",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 2.56
+                },
+                {
+                  "parameter": "Fósforo total",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Nitratos",
+                  "operator": "lte",
+                  "unit": "mg NO3/L",
+                  "max": 13,
+                  "basis": "NO3"
+                },
+                {
+                  "parameter": "Amoniaco total",
+                  "operator": "special",
+                  "unit": "mg NH3/L",
+                  "special_rule": "ammonia_eca_freshwater"
+                },
+                {
+                  "parameter": "Oxígeno disuelto",
+                  "operator": "gte",
+                  "unit": "mg/L",
+                  "min": 5,
+                  "notes": "Valor mínimo."
+                },
+                {
+                  "parameter": "pH",
+                  "operator": "range",
+                  "unit": "Unidad de pH",
+                  "max": 9.0,
+                  "min": 6.5
+                },
+                {
+                  "parameter": "Sólidos suspendidos totales",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 100
+                },
+                {
+                  "parameter": "Sulfuros",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.002
+                },
+                {
+                  "parameter": "Temperatura",
+                  "operator": "variation",
+                  "unit": "°C",
+                  "max": 3,
+                  "notes": "Δ °C respecto del promedio mensual multianual."
+                }
+              ]
+            },
+            {
+              "name": "Inorgánicos",
+              "parameter_type": "Inorgánico",
+              "limits": [
+                {
+                  "parameter": "Antimonio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.64
+                },
+                {
+                  "parameter": "Arsénico",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.15
+                },
+                {
+                  "parameter": "Bario",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.7
+                },
+                {
+                  "parameter": "Cadmio disuelto",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.00025
+                },
+                {
+                  "parameter": "Cobre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                },
+                {
+                  "parameter": "Cromo VI",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.011
+                },
+                {
+                  "parameter": "Mercurio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0001
+                },
+                {
+                  "parameter": "Níquel",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.052
+                },
+                {
+                  "parameter": "Plomo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0025
+                },
+                {
+                  "parameter": "Selenio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.005
+                },
+                {
+                  "parameter": "Talio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0008
+                },
+                {
+                  "parameter": "Zinc",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.12
+                }
+              ]
+            },
+            {
+              "name": "Orgánicos",
+              "parameter_type": "Orgánico",
+              "limits": [
+                {
+                  "parameter": "Hidrocarburos totales de petróleo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.5
+                },
+                {
+                  "parameter": "Hexaclorobutadieno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0006
+                },
+                {
+                  "parameter": "Benceno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Benzo(a)pireno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0001
+                },
+                {
+                  "parameter": "Antraceno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0004
+                },
+                {
+                  "parameter": "Fluoranteno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001
+                },
+                {
+                  "parameter": "Bifenilos policlorados (PCB)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1.4e-05
+                },
+                {
+                  "parameter": "Malatión",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0001
+                },
+                {
+                  "parameter": "Paratión",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1.3e-05
+                },
+                {
+                  "parameter": "Aldrín",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 4e-06
+                },
+                {
+                  "parameter": "Clordano",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 4.3e-06
+                },
+                {
+                  "parameter": "DDT",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1e-06
+                },
+                {
+                  "parameter": "Dieldrín",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5.6e-05
+                },
+                {
+                  "parameter": "Endosulfán",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5.6e-05
+                },
+                {
+                  "parameter": "Endrin",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3.6e-05
+                },
+                {
+                  "parameter": "Heptacloro",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3.8e-06
+                },
+                {
+                  "parameter": "Heptacloro Epóxido",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3.8e-06
+                },
+                {
+                  "parameter": "Lindano",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.00095
+                },
+                {
+                  "parameter": "Pentaclorofenol (PCP)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001
+                },
+                {
+                  "parameter": "Aldicarb",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001
+                }
+              ]
+            },
+            {
+              "name": "Microbiológico",
+              "parameter_type": "Microbiológico",
+              "limits": [
+                {
+                  "parameter": "Coliformes termotolerantes",
+                  "operator": "lte",
+                  "unit": "NMP/100 mL",
+                  "max": 2000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "E2-S",
+          "name": "Subcategoría E2: Ríos - Selva",
+          "description": "Subcategoría E2: Ríos - Selva",
+          "groups": [
+            {
+              "name": "Físicos-químicos",
+              "parameter_type": "Físico-químico",
+              "limits": [
+                {
+                  "parameter": "Aceites y grasas",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5.0,
+                  "notes": "MEH."
+                },
+                {
+                  "parameter": "Cianuro libre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0052
+                },
+                {
+                  "parameter": "Color",
+                  "operator": "lte",
+                  "unit": "UCV",
+                  "max": 20,
+                  "notes": "20 para aguas claras."
+                },
+                {
+                  "parameter": "Conductividad",
+                  "operator": "lte",
+                  "unit": "µS/cm",
+                  "max": 1000
+                },
+                {
+                  "parameter": "Demanda bioquímica de oxígeno (DBO5)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 10
+                },
+                {
+                  "parameter": "Fenoles",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 2.56
+                },
+                {
+                  "parameter": "Fósforo total",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Nitratos",
+                  "operator": "lte",
+                  "unit": "mg NO3/L",
+                  "max": 13,
+                  "basis": "NO3"
+                },
+                {
+                  "parameter": "Amoniaco total",
+                  "operator": "special",
+                  "unit": "mg NH3/L",
+                  "special_rule": "ammonia_eca_freshwater"
+                },
+                {
+                  "parameter": "Oxígeno disuelto",
+                  "operator": "gte",
+                  "unit": "mg/L",
+                  "min": 5,
+                  "notes": "Valor mínimo."
+                },
+                {
+                  "parameter": "pH",
+                  "operator": "range",
+                  "unit": "Unidad de pH",
+                  "max": 9.0,
+                  "min": 6.5
+                },
+                {
+                  "parameter": "Sólidos suspendidos totales",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 400
+                },
+                {
+                  "parameter": "Sulfuros",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.002
+                },
+                {
+                  "parameter": "Temperatura",
+                  "operator": "variation",
+                  "unit": "°C",
+                  "max": 3,
+                  "notes": "Δ °C respecto del promedio mensual multianual."
+                }
+              ]
+            },
+            {
+              "name": "Inorgánicos",
+              "parameter_type": "Inorgánico",
+              "limits": [
+                {
+                  "parameter": "Antimonio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.64
+                },
+                {
+                  "parameter": "Arsénico",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.15
+                },
+                {
+                  "parameter": "Bario",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1
+                },
+                {
+                  "parameter": "Cadmio disuelto",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.00025
+                },
+                {
+                  "parameter": "Cobre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.1
+                },
+                {
+                  "parameter": "Cromo VI",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.011
+                },
+                {
+                  "parameter": "Mercurio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0001
+                },
+                {
+                  "parameter": "Níquel",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.052
+                },
+                {
+                  "parameter": "Plomo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0025
+                },
+                {
+                  "parameter": "Selenio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.005
+                },
+                {
+                  "parameter": "Talio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0008
+                },
+                {
+                  "parameter": "Zinc",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.12
+                }
+              ]
+            },
+            {
+              "name": "Orgánicos",
+              "parameter_type": "Orgánico",
+              "limits": [
+                {
+                  "parameter": "Hidrocarburos totales de petróleo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.5
+                },
+                {
+                  "parameter": "Hexaclorobutadieno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0006
+                },
+                {
+                  "parameter": "Benceno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Benzo(a)pireno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0001
+                },
+                {
+                  "parameter": "Antraceno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0004
+                },
+                {
+                  "parameter": "Fluoranteno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001
+                },
+                {
+                  "parameter": "Bifenilos policlorados (PCB)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1.4e-05
+                },
+                {
+                  "parameter": "Malatión",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0001
+                },
+                {
+                  "parameter": "Paratión",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1.3e-05
+                },
+                {
+                  "parameter": "Aldrín",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 4e-06
+                },
+                {
+                  "parameter": "Clordano",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 4.3e-06
+                },
+                {
+                  "parameter": "DDT",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1e-06
+                },
+                {
+                  "parameter": "Dieldrín",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5.6e-05
+                },
+                {
+                  "parameter": "Endosulfán",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5.6e-05
+                },
+                {
+                  "parameter": "Endrin",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3.6e-05
+                },
+                {
+                  "parameter": "Heptacloro",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3.8e-06
+                },
+                {
+                  "parameter": "Heptacloro Epóxido",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3.8e-06
+                },
+                {
+                  "parameter": "Lindano",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.00095
+                },
+                {
+                  "parameter": "Pentaclorofenol (PCP)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001
+                },
+                {
+                  "parameter": "Aldicarb",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001
+                }
+              ]
+            },
+            {
+              "name": "Microbiológico",
+              "parameter_type": "Microbiológico",
+              "limits": [
+                {
+                  "parameter": "Coliformes termotolerantes",
+                  "operator": "lte",
+                  "unit": "NMP/100 mL",
+                  "max": 2000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "E3-E",
+          "name": "Subcategoría E3: Ecosistemas costeros y marinos - Estuarios",
+          "description": "Subcategoría E3: Ecosistemas costeros y marinos - Estuarios",
+          "groups": [
+            {
+              "name": "Físicos-químicos",
+              "parameter_type": "Físico-químico",
+              "limits": [
+                {
+                  "parameter": "Aceites y grasas",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5.0,
+                  "notes": "MEH."
+                },
+                {
+                  "parameter": "Cianuro libre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001
+                },
+                {
+                  "parameter": "Demanda bioquímica de oxígeno (DBO5)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 15
+                },
+                {
+                  "parameter": "Fenoles",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5.8
+                },
+                {
+                  "parameter": "Fósforo total",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.124
+                },
+                {
+                  "parameter": "Nitratos",
+                  "operator": "lte",
+                  "unit": "mg NO3/L",
+                  "max": 200,
+                  "basis": "NO3"
+                },
+                {
+                  "parameter": "Amoniaco total",
+                  "operator": "special",
+                  "unit": "mg NH3/L",
+                  "special_rule": "ammonia_eca_marine",
+                  "notes": "Aplicar Tabla N° 1 de amoniaco total en función de pH, temperatura y salinidad."
+                },
+                {
+                  "parameter": "Oxígeno disuelto",
+                  "operator": "gte",
+                  "unit": "mg/L",
+                  "min": 4,
+                  "notes": "Valor mínimo."
+                },
+                {
+                  "parameter": "pH",
+                  "operator": "range",
+                  "unit": "Unidad de pH",
+                  "max": 8.5,
+                  "min": 6.8
+                },
+                {
+                  "parameter": "Sólidos suspendidos totales",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 100
+                },
+                {
+                  "parameter": "Sulfuros",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.002
+                },
+                {
+                  "parameter": "Temperatura",
+                  "operator": "variation",
+                  "unit": "°C",
+                  "max": 2,
+                  "notes": "Δ °C respecto del promedio mensual multianual."
+                }
+              ]
+            },
+            {
+              "name": "Inorgánicos",
+              "parameter_type": "Inorgánico",
+              "limits": [
+                {
+                  "parameter": "Arsénico",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.036
+                },
+                {
+                  "parameter": "Bario",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1
+                },
+                {
+                  "parameter": "Cadmio disuelto",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0088
+                },
+                {
+                  "parameter": "Cobre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Cromo VI",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Mercurio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0001
+                },
+                {
+                  "parameter": "Níquel",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0082
+                },
+                {
+                  "parameter": "Plomo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0081
+                },
+                {
+                  "parameter": "Selenio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.071
+                },
+                {
+                  "parameter": "Zinc",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.081
+                }
+              ]
+            },
+            {
+              "name": "Orgánicos",
+              "parameter_type": "Orgánico",
+              "limits": [
+                {
+                  "parameter": "Hidrocarburos totales de petróleo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.5
+                },
+                {
+                  "parameter": "Hexaclorobutadieno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0006
+                },
+                {
+                  "parameter": "Benceno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Benzo(a)pireno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0001
+                },
+                {
+                  "parameter": "Antraceno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0004
+                },
+                {
+                  "parameter": "Fluoranteno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001
+                },
+                {
+                  "parameter": "Bifenilos policlorados (PCB)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3e-05
+                },
+                {
+                  "parameter": "Malatión",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0001
+                },
+                {
+                  "parameter": "Clordano",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 4e-06
+                },
+                {
+                  "parameter": "DDT",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1e-06
+                },
+                {
+                  "parameter": "Dieldrín",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1.9e-06
+                },
+                {
+                  "parameter": "Endosulfán",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 8.7e-06
+                },
+                {
+                  "parameter": "Endrin",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 2.3e-06
+                },
+                {
+                  "parameter": "Heptacloro",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3.6e-06
+                },
+                {
+                  "parameter": "Heptacloro Epóxido",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3.6e-06
+                },
+                {
+                  "parameter": "Pentaclorofenol (PCP)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001
+                },
+                {
+                  "parameter": "Aldicarb",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.00015
+                }
+              ]
+            },
+            {
+              "name": "Microbiológico",
+              "parameter_type": "Microbiológico",
+              "limits": [
+                {
+                  "parameter": "Coliformes termotolerantes",
+                  "operator": "lte",
+                  "unit": "NMP/100 mL",
+                  "max": 1000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "E3-M",
+          "name": "Subcategoría E3: Ecosistemas costeros y marinos - Marinos",
+          "description": "Subcategoría E3: Ecosistemas costeros y marinos - Marinos",
+          "groups": [
+            {
+              "name": "Físicos-químicos",
+              "parameter_type": "Físico-químico",
+              "limits": [
+                {
+                  "parameter": "Aceites y grasas",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5.0,
+                  "notes": "MEH."
+                },
+                {
+                  "parameter": "Cianuro libre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001
+                },
+                {
+                  "parameter": "Demanda bioquímica de oxígeno (DBO5)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 10
+                },
+                {
+                  "parameter": "Fenoles",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 5.8
+                },
+                {
+                  "parameter": "Fósforo total",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.062
+                },
+                {
+                  "parameter": "Nitratos",
+                  "operator": "lte",
+                  "unit": "mg NO3/L",
+                  "max": 200,
+                  "basis": "NO3"
+                },
+                {
+                  "parameter": "Amoniaco total",
+                  "operator": "special",
+                  "unit": "mg NH3/L",
+                  "special_rule": "ammonia_eca_marine",
+                  "notes": "Aplicar Tabla N° 1 de amoniaco total en función de pH, temperatura y salinidad."
+                },
+                {
+                  "parameter": "Oxígeno disuelto",
+                  "operator": "gte",
+                  "unit": "mg/L",
+                  "min": 4,
+                  "notes": "Valor mínimo."
+                },
+                {
+                  "parameter": "pH",
+                  "operator": "range",
+                  "unit": "Unidad de pH",
+                  "max": 8.5,
+                  "min": 6.8
+                },
+                {
+                  "parameter": "Sólidos suspendidos totales",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 30
+                },
+                {
+                  "parameter": "Sulfuros",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.002
+                },
+                {
+                  "parameter": "Temperatura",
+                  "operator": "variation",
+                  "unit": "°C",
+                  "max": 2,
+                  "notes": "Δ °C respecto del promedio mensual multianual."
+                }
+              ]
+            },
+            {
+              "name": "Inorgánicos",
+              "parameter_type": "Inorgánico",
+              "limits": [
+                {
+                  "parameter": "Arsénico",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.036
+                },
+                {
+                  "parameter": "Bario",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1
+                },
+                {
+                  "parameter": "Cadmio disuelto",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0088
+                },
+                {
+                  "parameter": "Cobre",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Cromo VI",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Mercurio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0001
+                },
+                {
+                  "parameter": "Níquel",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0082
+                },
+                {
+                  "parameter": "Plomo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0081
+                },
+                {
+                  "parameter": "Selenio",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.071
+                },
+                {
+                  "parameter": "Zinc",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.081
+                }
+              ]
+            },
+            {
+              "name": "Orgánicos",
+              "parameter_type": "Orgánico",
+              "limits": [
+                {
+                  "parameter": "Hidrocarburos totales de petróleo",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.5
+                },
+                {
+                  "parameter": "Hexaclorobutadieno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0006
+                },
+                {
+                  "parameter": "Benceno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.05
+                },
+                {
+                  "parameter": "Benzo(a)pireno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0001
+                },
+                {
+                  "parameter": "Antraceno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0004
+                },
+                {
+                  "parameter": "Fluoranteno",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001
+                },
+                {
+                  "parameter": "Bifenilos policlorados (PCB)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3e-05
+                },
+                {
+                  "parameter": "Malatión",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.0001
+                },
+                {
+                  "parameter": "Clordano",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 4e-06
+                },
+                {
+                  "parameter": "DDT",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1e-06
+                },
+                {
+                  "parameter": "Dieldrín",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 1.9e-06
+                },
+                {
+                  "parameter": "Endosulfán",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 8.7e-06
+                },
+                {
+                  "parameter": "Endrin",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 2.3e-06
+                },
+                {
+                  "parameter": "Heptacloro",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3.6e-06
+                },
+                {
+                  "parameter": "Heptacloro Epóxido",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 3.6e-06
+                },
+                {
+                  "parameter": "Pentaclorofenol (PCP)",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.001
+                },
+                {
+                  "parameter": "Aldicarb",
+                  "operator": "lte",
+                  "unit": "mg/L",
+                  "max": 0.00015
+                }
+              ]
+            },
+            {
+              "name": "Microbiológico",
+              "parameter_type": "Microbiológico",
+              "limits": [
+                {
+                  "parameter": "Coliformes termotolerantes",
+                  "operator": "lte",
+                  "unit": "NMP/100 mL",
+                  "max": 2000
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

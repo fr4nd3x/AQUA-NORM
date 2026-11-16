@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="485.7624pt" viewBox="0 0 864 485.7624" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-16T14:44:55.285408</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 485.7624 
+L 864 485.7624 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 24.96 14.400071 
+L 39.36 14.400071 
+Q 42.24 14.400071 42.24 17.280085 
+L 42.24 38.40019 
+Q 42.24 41.280204 39.36 41.280204 
+L 24.96 41.280204 
+Q 22.08 41.280204 22.08 38.40019 
+L 22.08 17.280085 
+Q 22.08 14.400071 24.96 14.400071 
+z
+" clip-path="url(#pff5952e114)" style="fill: #6b7280"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 212.16 51.840256 
+L 594.24 51.840256 
+Q 600 51.840256 600 57.600285 
+L 600 329.281627 
+Q 600 335.041655 594.24 335.041655 
+L 212.16 335.041655 
+Q 206.4 335.041655 206.4 329.281627 
+L 206.4 57.600285 
+Q 206.4 51.840256 212.16 51.840256 
+z
+" clip-path="url(#pff5952e114)" style="fill: #f5f6f7; stroke-dasharray: 8.4,5.6; stroke-dashoffset: 0; stroke: #334e68; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 23.04 72.000356 
+L 164.16 72.000356 
+Q 168 72.000356 168 75.840375 
+L 168 144.960716 
+Q 168 148.800735 164.16 148.800735 
+L 23.04 148.800735 
+Q 19.2 148.800735 19.2 144.960716 
+L 19.2 75.840375 
+Q 19.2 72.000356 23.04 72.000356 
+z
+" clip-path="url(#pff5952e114)" style="fill: #eef5f9; stroke: #0b6fa4; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 642.24 72.000356 
+L 840.96 72.000356 
+Q 844.8 72.000356 844.8 75.840375 
+L 844.8 149.76074 
+Q 844.8 153.600759 840.96 153.600759 
+L 642.24 153.600759 
+Q 638.4 153.600759 638.4 149.76074 
+L 638.4 75.840375 
+Q 638.4 72.000356 642.24 72.000356 
+z
+" clip-path="url(#pff5952e114)" style="fill: #f7f3ed; stroke: #8a5a00; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 642.24 192.000949 
+L 840.96 192.000949 
+Q 844.8 192.000949 844.8 195.840968 
+L 844.8 269.761333 
+Q 844.8 273.601352 840.96 273.601352 
+L 642.24 273.601352 
+Q 638.4 273.601352 638.4 269.761333 
+L 638.4 195.840968 
+Q 638.4 192.000949 642.24 192.000949 
+z
+" clip-path="url(#pff5952e114)" style="fill: #f5f5f6; stroke-dasharray: 6.75,4.05; stroke-dashoffset: 0; stroke: #6b7280; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 23.04 268.801328 
+L 164.16 268.801328 
+Q 168 268.801328 168 272.641347 
+L 168 346.561712 
+Q 168 350.401731 164.16 350.401731 
+L 23.04 350.401731 
+Q 19.2 350.401731 19.2 346.561712 
+L 19.2 272.641347 
+Q 19.2 268.801328 23.04 268.801328 
+z
+" clip-path="url(#pff5952e114)" style="fill: #ffffff; stroke-dasharray: 6.75,4.05; stroke-dashoffset: 0; stroke: #0b6fa4; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 224.64 75.840375 
+L 581.76 75.840375 
+Q 585.6 75.840375 585.6 79.680394 
+L 585.6 109.440541 
+Q 585.6 113.28056 581.76 113.28056 
+L 224.64 113.28056 
+Q 220.8 113.28056 220.8 109.440541 
+L 220.8 79.680394 
+Q 220.8 75.840375 224.64 75.840375 
+z
+" clip-path="url(#pff5952e114)" style="fill: #f1f3f4; stroke: #334e68; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 224.64 118.080583 
+L 581.76 118.080583 
+Q 585.6 118.080583 585.6 121.920602 
+L 585.6 151.680749 
+Q 585.6 155.520768 581.76 155.520768 
+L 224.64 155.520768 
+Q 220.8 155.520768 220.8 151.680749 
+L 220.8 121.920602 
+Q 220.8 118.080583 224.64 118.080583 
+z
+" clip-path="url(#pff5952e114)" style="fill: #f1f3f4; stroke: #334e68; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 224.64 160.320792 
+L 581.76 160.320792 
+Q 585.6 160.320792 585.6 164.160811 
+L 585.6 193.920958 
+Q 585.6 197.760977 581.76 197.760977 
+L 224.64 197.760977 
+Q 220.8 197.760977 220.8 193.920958 
+L 220.8 164.160811 
+Q 220.8 160.320792 224.64 160.320792 
+z
+" clip-path="url(#pff5952e114)" style="fill: #f4f2f7; stroke: #5b4b8a; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 224.64 202.561001 
+L 581.76 202.561001 
+Q 585.6 202.561001 585.6 206.40102 
+L 585.6 236.161167 
+Q 585.6 240.001186 581.76 240.001186 
+L 224.64 240.001186 
+Q 220.8 240.001186 220.8 236.161167 
+L 220.8 206.40102 
+Q 220.8 202.561001 224.64 202.561001 
+z
+" clip-path="url(#pff5952e114)" style="fill: #f7f3ed; stroke: #8a5a00; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 224.64 244.801209 
+L 581.76 244.801209 
+Q 585.6 244.801209 585.6 248.641228 
+L 585.6 278.401375 
+Q 585.6 282.241394 581.76 282.241394 
+L 224.64 282.241394 
+Q 220.8 282.241394 220.8 278.401375 
+L 220.8 248.641228 
+Q 220.8 244.801209 224.64 244.801209 
+z
+" clip-path="url(#pff5952e114)" style="fill: #f5f5f6; stroke: #6b7280; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 224.64 287.041418 
+L 581.76 287.041418 
+Q 585.6 287.041418 585.6 290.881437 
+L 585.6 320.641584 
+Q 585.6 324.481603 581.76 324.481603 
+L 224.64 324.481603 
+Q 220.8 324.481603 220.8 320.641584 
+L 220.8 290.881437 
+Q 220.8 287.041418 224.64 287.041418 
+z
+" clip-path="url(#pff5952e114)" style="fill: #f7f3ed; stroke: #8a5a00; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 22.08 48.000237 
+L 841.92 48.000237 
+" clip-path="url(#pff5952e114)" style="fill: none; stroke: #c7d2dd; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 22.08 462.722286 
+L 841.92 462.722286 
+" clip-path="url(#pff5952e114)" style="fill: none; stroke: #c7d2dd; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 169.000898 111.36055 
+Q 186.720034 111.36055 202.650316 111.36055 
+" clip-path="url(#pff5952e114)" style="fill: none; stroke: #0b6fa4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 197.450316 108.76055 
+L 202.650316 111.36055 
+L 197.450316 113.96055 
+z
+" clip-path="url(#pff5952e114)" style="fill: #0b6fa4; stroke: #0b6fa4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 586.603008 96.000474 
+Q 611.520395 96.000474 634.648927 96.000474 
+" clip-path="url(#pff5952e114)" style="fill: none; stroke: #8a5a00; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 629.448927 93.400474 
+L 634.648927 96.000474 
+L 629.448927 98.600474 
+z
+" clip-path="url(#pff5952e114)" style="fill: #8a5a00; stroke: #8a5a00; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 601.000898 205.441015 
+Q 618.720034 205.441015 634.985726 205.441015 
+" clip-path="url(#pff5952e114)" style="fill: none; stroke-dasharray: 5.2,3.9; stroke-dashoffset: 0; stroke: #6b7280; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 629.785726 202.841015 
+L 634.985726 205.441015 
+L 629.785726 208.041015 
+z
+" clip-path="url(#pff5952e114)" style="fill: #6b7280; stroke-dasharray: 5.2,3.9; stroke-dashoffset: 0; stroke: #6b7280; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 169.000898 307.201518 
+Q 186.720034 307.201518 203.097529 307.201518 
+" clip-path="url(#pff5952e114)" style="fill: none; stroke-dasharray: 4.8,3.6; stroke-dashoffset: 0; stroke: #0b6fa4; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 197.897529 304.601518 
+L 203.097529 307.201518 
+L 197.897529 309.801518 
+z
+" clip-path="url(#pff5952e114)" style="fill: #0b6fa4; stroke-dasharray: 4.8,3.6; stroke-dashoffset: 0; stroke: #0b6fa4; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 19.2 454.082243 
+L 33.6 454.082243 
+" clip-path="url(#pff5952e114)" style="fill: none; stroke: #5f6b7a; stroke-width: 1.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 139.2 454.082243 
+L 153.6 454.082243 
+" clip-path="url(#pff5952e114)" style="fill: none; stroke-dasharray: 6.8,5.1; stroke-dashoffset: 0; stroke: #52606d; stroke-width: 1.7"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="32.16" y="32.775684" transform="rotate(-0 32.16 32.775684)">J</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 17.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="48.96" y="29.617346" transform="rotate(-0 48.96 29.617346)">Diagrama de despliegue</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="49.44" y="44.254683" transform="rotate(-0 49.44 44.254683)">Entorno real: contenedor, base de datos y servicios opcionales</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="22.08" y="470.402324" transform="rotate(-0 22.08 470.402324)">AQUA NORM · Análisis técnico del software</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #52606d" x="841.92" y="470.402324" transform="rotate(-0 841.92 470.402324)">Diagrama J</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #334e68" x="214.08" y="64.894785" transform="rotate(-0 214.08 64.894785)">HOST DOCKER · docker-compose.yml</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0b6fa4" x="24.96" y="83.74275" transform="rotate(-0 24.96 83.74275)">Cliente · navegador</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="94.952725" transform="rotate(-0 24.96 94.952725)">Chrome, Edge o Firefox</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="105.435977" transform="rotate(-0 24.96 105.435977)">http(s)://servidor:8000</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="115.919229" transform="rotate(-0 24.96 115.919229)">token JWT en localStorage</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #8a5a00" x="644.16" y="83.741937" transform="rotate(-0 644.16 83.741937)">PostgreSQL 16</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="94.952725" transform="rotate(-0 644.16 94.952725)">imagen postgres:16-alpine</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="105.435977" transform="rotate(-0 644.16 105.435977)">puerto 5432 · volumen pgdata</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="115.919229" transform="rotate(-0 644.16 115.919229)">base aqua_norm</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="126.73848" transform="rotate(-0 644.16 126.73848)">13 tablas · 809 límites</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b7280" x="644.16" y="204.159343" transform="rotate(-0 644.16 204.159343)">LLM / visión (opcional)</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="214.953318" transform="rotate(-0 644.16 214.953318)">OpenAI u Ollama por HTTPS</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="225.43657" transform="rotate(-0 644.16 225.43657)">AI_LLM_ENABLED=false por defecto</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="236.255822" transform="rotate(-0 644.16 236.255822)">sólo sugiere nombres</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="644.16" y="246.739073" transform="rotate(-0 644.16 246.739073)">de parámetros ambiguos</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 8.786482px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0b6fa4" x="24.96" y="279.317701" transform="rotate(-0 24.96 279.317701)">Modo desarrollo · Windows</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="289.778742" transform="rotate(-0 24.96 289.778742)">venv + uvicorn --reload</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="300.261994" transform="rotate(-0 24.96 300.261994)">SQLite backend/aqua_norm.db</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="310.745246" transform="rotate(-0 24.96 310.745246)">sin Docker ni PostgreSQL</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="24.96" y="321.228497" transform="rotate(-0 24.96 321.228497)">mismas pruebas: 109 ok</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 9.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #334e68" x="226.56" y="87.126862" transform="rotate(-0 226.56 87.126862)">Contenedor app · python:3.12-slim</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 7.65px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="226.56" y="97.488458" transform="rotate(-0 226.56 97.488458)">uvicorn app.main:app --host 0.0.0.0 --port 8000</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 7.65px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="226.56" y="107.035705" transform="rotate(-0 226.56 107.035705)">Tesseract instalado en la imagen · usuario no root 10001</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 9.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #334e68" x="226.56" y="129.759071" transform="rotate(-0 226.56 129.759071)">FastAPI + frontend estático</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 7.65px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="226.56" y="139.728666" transform="rotate(-0 226.56 139.728666)">76 endpoints · fallback SPA · CORS · /api/health</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 7.65px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="226.56" y="149.275913" transform="rotate(-0 226.56 149.275913)">Pydantic valida cada contrato</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 9.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5b4b8a" x="226.56" y="171.60728" transform="rotate(-0 226.56 171.60728)">Tesseract OCR 5.4 · local</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 7.65px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="226.56" y="181.968875" transform="rotate(-0 226.56 181.968875)">idiomas spa, eng, osd · tessdata en storage/</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 7.65px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="226.56" y="191.822122" transform="rotate(-0 226.56 191.822122)">se usa sólo si la lectura digital no basta</text>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 9.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #8a5a00" x="226.56" y="213.847489" transform="rotate(-0 226.56 213.847489)">Volumen storage/</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 7.65px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="226.56" y="224.209084" transform="rotate(-0 226.56 224.209084)">uploads/ · exports/ · tessdata/</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 7.65px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="226.56" y="233.756331" transform="rotate(-0 226.56 233.756331)">los archivos sobreviven al contenedor</text>
+   </g>
+   <g id="text_38">
+    <text style="font-weight: 700; font-size: 9.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b7280" x="226.56" y="256.479697" transform="rotate(-0 226.56 256.479697)">Healthcheck y configuración</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 7.65px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="226.56" y="266.449292" transform="rotate(-0 226.56 266.449292)">HEALTHCHECK /api/health cada 30 s</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 7.65px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="226.56" y="275.995942" transform="rotate(-0 226.56 275.995942)">DATABASE_URL · SECRET_KEY · AI_* por entorno</text>
+   </g>
+   <g id="text_41">
+    <text style="font-weight: 700; font-size: 9.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #8a5a00" x="226.56" y="298.327906" transform="rotate(-0 226.56 298.327906)">Migraciones al iniciar</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 7.65px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="226.56" y="308.689501" transform="rotate(-0 226.56 308.689501)">create_all + ALTER TABLE idempotente</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 7.65px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="226.56" y="318.542748" transform="rotate(-0 226.56 318.542748)">seed de normativas, parámetros y límites</text>
+   </g>
+   <g id="text_44">
+    <g id="patch_18">
+     <path d="M 163.685 109.440512 
+L 209.755 109.440512 
+Q 211.515 109.440512 211.515 107.680512 
+L 211.515 99.680512 
+Q 211.515 97.920512 209.755 97.920512 
+L 163.685 97.920512 
+Q 161.925 97.920512 161.925 99.680512 
+L 161.925 107.680512 
+Q 161.925 109.440512 163.685 109.440512 
+z
+" style="fill: #ffffff; opacity: 0.94"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0b6fa4" x="186.72" y="105.758637" transform="rotate(-0 186.72 105.758637)">HTTP :8000</text>
+   </g>
+   <g id="text_45">
+    <g id="patch_19">
+     <path d="M 592.655 94.080436 
+L 630.385 94.080436 
+Q 632.145 94.080436 632.145 92.320436 
+L 632.145 84.320436 
+Q 632.145 82.560436 630.385 82.560436 
+L 592.655 82.560436 
+Q 590.895 82.560436 590.895 84.320436 
+L 590.895 92.320436 
+Q 590.895 94.080436 592.655 94.080436 
+z
+" style="fill: #ffffff; opacity: 0.94"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #8a5a00" x="611.52" y="90.398561" transform="rotate(-0 611.52 90.398561)">TCP 5432</text>
+   </g>
+   <g id="text_46">
+    <g id="patch_20">
+     <path d="M 605.944375 203.520977 
+L 631.495625 203.520977 
+Q 633.255625 203.520977 633.255625 201.760977 
+L 633.255625 193.760977 
+Q 633.255625 192.000977 631.495625 192.000977 
+L 605.944375 192.000977 
+Q 604.184375 192.000977 604.184375 193.760977 
+L 604.184375 201.760977 
+Q 604.184375 203.520977 605.944375 203.520977 
+z
+" style="fill: #ffffff; opacity: 0.94"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #6b7280" x="618.72" y="199.839102" transform="rotate(-0 618.72 199.839102)">HTTPS</text>
+   </g>
+   <g id="text_47">
+    <g id="patch_21">
+     <path d="M 177.399375 305.281792 
+L 196.040625 305.281792 
+Q 197.800625 305.281792 197.800625 303.521792 
+L 197.800625 295.521167 
+Q 197.800625 293.761167 196.040625 293.761167 
+L 177.399375 293.761167 
+Q 175.639375 293.761167 175.639375 295.521167 
+L 175.639375 303.521792 
+Q 175.639375 305.281792 177.399375 305.281792 
+z
+" style="fill: #ffffff; opacity: 0.94"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0b6fa4" x="186.72" y="301.599917" transform="rotate(-0 186.72 301.599917)">local</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="19.2" y="396.320644" transform="rotate(-0 19.2 396.320644)">La misma imagen sirve para desarrollo y producción; sólo cambian DATABASE_URL, las variables AI_* y el proxy TLS.</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="19.2" y="405.592692" transform="rotate(-0 19.2 405.592692)">El puerto 8000 se publica al host; PostgreSQL queda en la red interna de docker-compose salvo que se exponga.</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="36.96" y="456.212642" transform="rotate(-0 36.96 456.212642)">Despliegue principal</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52606d" x="156.96" y="456.212642" transform="rotate(-0 156.96 456.212642)">Componente opcional o local</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pff5952e114">
+   <rect x="0" y="0" width="864" height="485.7624"/>
+  </clipPath>
+ </defs>
+</svg>

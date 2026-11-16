@@ -1,0 +1,223 @@
+{
+  "code": "DS031-2010-SA",
+  "name": "Reglamento de la Calidad del Agua para Consumo Humano",
+  "short_name": "D.S. N.° 031-2010-SA",
+  "authority": "Ministerio de Salud (MINSA) - DIGESA",
+  "version": "2010",
+  "scope": "Agua destinada al consumo humano",
+  "source_url": "https://www.digesa.minsa.gob.pe/publicaciones/descargas/Reglamento_Calidad_Agua.pdf",
+  "notes": "Los límites máximos permisibles (LMP) se transcribieron de los Anexos I a IV del D.S. N.° 031-2010-SA. No mezclar estos criterios con los ECA para cuerpos de agua del D.S. N.° 004-2017-MINAM.",
+  "categories": [
+    {
+      "code": "DS031-I",
+      "name": "Anexo I: Parámetros microbiológicos y parasitológicos",
+      "description": "Límites máximos permisibles de parámetros microbiológicos y parasitológicos para agua de consumo humano.",
+      "subcategories": [
+        {
+          "code": "DS031-I-01",
+          "name": "Control microbiológico y parasitológico",
+          "description": "Anexo I del D.S. N.° 031-2010-SA.",
+          "groups": [
+            {
+              "name": "Microbiológicos y parasitológicos",
+              "parameter_type": "Microbiológico",
+              "limits": [
+                {"parameter": "Bacterias coliformes totales", "operator": "lte", "max": 0, "unit": "UFC/100 mL", "annex": "Anexo I", "notes": "UFC/100 mL a 35 °C. Si se usa NMP por tubos múltiples: < 1,8/100 mL."},
+                {"parameter": "Escherichia coli", "operator": "lte", "max": 0, "unit": "UFC/100 mL", "annex": "Anexo I", "notes": "UFC/100 mL a 44,5 °C."},
+                {"parameter": "Bacterias coliformes termotolerantes", "operator": "lte", "max": 0, "unit": "UFC/100 mL", "annex": "Anexo I", "notes": "UFC/100 mL a 44,5 °C. También denominadas coliformes fecales."},
+                {"parameter": "Bacterias heterotróficas", "operator": "lte", "max": 500, "unit": "UFC/mL", "annex": "Anexo I", "notes": "UFC/mL a 35 °C."},
+                {"parameter": "Huevos y larvas de helmintos, quistes y ooquistes de protozoarios patógenos", "operator": "lte", "max": 0, "unit": "N° org/L", "annex": "Anexo I", "parameter_type": "Parasitológico"},
+                {"parameter": "Virus", "operator": "lte", "max": 0, "unit": "UFC/mL", "annex": "Anexo I"},
+                {"parameter": "Organismos de vida libre", "operator": "lte", "max": 0, "unit": "N° org/L", "annex": "Anexo I", "parameter_type": "Biológico", "notes": "Algas, protozoarios, copépodos, rotíferos y nemátodos en todos sus estadios evolutivos."}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "DS031-II",
+      "name": "Anexo II: Parámetros de calidad organoléptica",
+      "description": "Límites máximos permisibles de parámetros organolépticos.",
+      "subcategories": [
+        {
+          "code": "DS031-II-01",
+          "name": "Control organoléptico",
+          "description": "Anexo II del D.S. N.° 031-2010-SA.",
+          "groups": [
+            {
+              "name": "Organolépticos",
+              "parameter_type": "Organoléptico",
+              "limits": [
+                {"parameter": "Olor", "operator": "eq", "value_text": "Aceptable", "unit": "—", "annex": "Anexo II"},
+                {"parameter": "Sabor", "operator": "eq", "value_text": "Aceptable", "unit": "—", "annex": "Anexo II"},
+                {"parameter": "Color", "operator": "lte", "max": 15, "unit": "UCV", "annex": "Anexo II", "notes": "UCV: unidad de color verdadero, escala Pt/Co."},
+                {"parameter": "Turbiedad", "operator": "lte", "max": 5, "unit": "UNT", "annex": "Anexo II", "notes": "UNT: unidad nefelométrica de turbiedad."},
+                {"parameter": "pH", "operator": "range", "min": 6.5, "max": 8.5, "unit": "Unidad de pH", "annex": "Anexo II"},
+                {"parameter": "Conductividad", "operator": "lte", "max": 1500, "unit": "µmho/cm", "annex": "Anexo II", "notes": "Conductividad a 25 °C."},
+                {"parameter": "Sólidos totales disueltos", "operator": "lte", "max": 1000, "unit": "mg/L", "annex": "Anexo II"},
+                {"parameter": "Cloruros", "operator": "lte", "max": 250, "unit": "mg/L", "annex": "Anexo II"},
+                {"parameter": "Sulfatos", "operator": "lte", "max": 250, "unit": "mg/L", "annex": "Anexo II"},
+                {"parameter": "Dureza total", "operator": "lte", "max": 500, "unit": "mg CaCO3/L", "annex": "Anexo II"},
+                {"parameter": "Amoniaco", "operator": "lte", "max": 1.5, "unit": "mg N/L", "annex": "Anexo II", "basis": "N"},
+                {"parameter": "Hierro", "operator": "lte", "max": 0.3, "unit": "mg/L", "annex": "Anexo II"},
+                {"parameter": "Manganeso", "operator": "lte", "max": 0.4, "unit": "mg/L", "annex": "Anexo II"},
+                {"parameter": "Aluminio", "operator": "lte", "max": 0.2, "unit": "mg/L", "annex": "Anexo II"},
+                {"parameter": "Cobre", "operator": "lte", "max": 2.0, "unit": "mg/L", "annex": "Anexo II"},
+                {"parameter": "Zinc", "operator": "lte", "max": 3.0, "unit": "mg/L", "annex": "Anexo II"},
+                {"parameter": "Sodio", "operator": "lte", "max": 200, "unit": "mg/L", "annex": "Anexo II"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "DS031-III",
+      "name": "Anexo III: Parámetros químicos inorgánicos y orgánicos",
+      "description": "Límites máximos permisibles de parámetros químicos inorgánicos y orgánicos.",
+      "subcategories": [
+        {
+          "code": "DS031-III-01",
+          "name": "Control químico inorgánico y orgánico",
+          "description": "Anexo III del D.S. N.° 031-2010-SA.",
+          "groups": [
+            {
+              "name": "Inorgánicos",
+              "parameter_type": "Inorgánico",
+              "limits": [
+                {"parameter": "Antimonio", "operator": "lte", "max": 0.020, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Arsénico", "operator": "lte", "max": 0.010, "unit": "mg/L", "annex": "Anexo III", "notes": "Nota 1: para sistemas existentes el plazo para alcanzar 0,010 mg/L se establece en el Plan de Adecuación Sanitaria."},
+                {"parameter": "Bario", "operator": "lte", "max": 0.700, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Boro", "operator": "lte", "max": 1.500, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Cadmio", "operator": "lte", "max": 0.003, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Cianuro", "operator": "lte", "max": 0.070, "unit": "mg/L", "annex": "Anexo III", "notes": "Cianuro como CN-."},
+                {"parameter": "Cloro", "operator": "lte", "max": 5, "unit": "mg/L", "annex": "Anexo III", "notes": "Nota 2: para una desinfección eficaz en redes de distribución, el cloro residual libre no debe ser menor de 0,5 mg/L."},
+                {"parameter": "Cloro residual libre", "operator": "range", "min": 0.5, "max": 5, "unit": "mg/L", "annex": "Anexo III / Art. 63", "condition": "Red de distribución", "notes": "Valor operacional de cloro residual libre en red de distribución, conforme a la Nota 2 del Anexo III."},
+                {"parameter": "Clorito", "operator": "lte", "max": 0.7, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Clorato", "operator": "lte", "max": 0.7, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Cromo total", "operator": "lte", "max": 0.050, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Flúor", "operator": "lte", "max": 1.000, "unit": "mg/L", "annex": "Anexo III", "notes": "Fluoruro."},
+                {"parameter": "Mercurio", "operator": "lte", "max": 0.001, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Níquel", "operator": "lte", "max": 0.020, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Nitratos", "operator": "lte", "max": 50.00, "unit": "mg NO3/L", "annex": "Anexo III", "basis": "NO3"},
+                {"parameter": "Nitritos", "operator": "lte", "max": 3.00, "unit": "mg NO2/L", "annex": "Anexo III", "basis": "NO2", "condition": "Exposición corta", "notes": "Límite para exposición corta."},
+                {"parameter": "Nitritos", "operator": "lte", "max": 0.20, "unit": "mg NO2/L", "annex": "Anexo III", "basis": "NO2", "condition": "Exposición larga", "notes": "Límite para exposición larga."},
+                {"parameter": "Plomo", "operator": "lte", "max": 0.010, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Selenio", "operator": "lte", "max": 0.010, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Molibdeno", "operator": "lte", "max": 0.07, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Uranio", "operator": "lte", "max": 0.015, "unit": "mg/L", "annex": "Anexo III"}
+              ]
+            },
+            {
+              "name": "Orgánicos",
+              "parameter_type": "Orgánico",
+              "limits": [
+                {"parameter": "Trihalometanos totales", "operator": "lte", "max": 1.00, "unit": "mg/L", "annex": "Anexo III", "notes": "Nota 3: suma de cocientes de cloroformo, dibromoclorometano, bromodiclorometano y bromoformo respecto de sus LMP ≤ 1,00."},
+                {"parameter": "Hidrocarburo disuelto o emulsionado; aceite mineral", "operator": "lte", "max": 0.01, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Aceites y grasas", "operator": "lte", "max": 0.5, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Alacloro", "operator": "lte", "max": 0.020, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Aldicarb", "operator": "lte", "max": 0.010, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Aldrín y dieldrín", "operator": "lte", "max": 0.00003, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Benceno", "operator": "lte", "max": 0.010, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Clordano", "operator": "lte", "max": 0.0002, "unit": "mg/L", "annex": "Anexo III", "notes": "Total de isómeros."},
+                {"parameter": "DDT", "operator": "lte", "max": 0.001, "unit": "mg/L", "annex": "Anexo III", "notes": "Total de isómeros."},
+                {"parameter": "Endrin", "operator": "lte", "max": 0.0006, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Lindano", "operator": "lte", "max": 0.002, "unit": "mg/L", "annex": "Anexo III", "notes": "Gamma HCH."},
+                {"parameter": "Hexaclorobenceno", "operator": "lte", "max": 0.001, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Heptacloro y heptacloroepóxido", "operator": "lte", "max": 0.00003, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Metoxicloro", "operator": "lte", "max": 0.020, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Pentaclorofenol", "operator": "lte", "max": 0.009, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "2,4-D", "operator": "lte", "max": 0.030, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Acrilamida", "operator": "lte", "max": 0.0005, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Epiclorhidrina", "operator": "lte", "max": 0.0004, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Cloruro de vinilo", "operator": "lte", "max": 0.0003, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Benzo(a)pireno", "operator": "lte", "max": 0.0007, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "1,2-dicloroetano", "operator": "lte", "max": 0.03, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Tetracloroeteno", "operator": "lte", "max": 0.04, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Monocloramina", "operator": "lte", "max": 3, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Tricloroeteno", "operator": "lte", "max": 0.07, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Tetracloruro de carbono", "operator": "lte", "max": 0.004, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Ftalato de di (2-etilhexilo)", "operator": "lte", "max": 0.008, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "1,2-Diclorobenceno", "operator": "lte", "max": 1, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "1,4-Diclorobenceno", "operator": "lte", "max": 0.3, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "1,1-Dicloroeteno", "operator": "lte", "max": 0.03, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "1,2-Dicloroeteno", "operator": "lte", "max": 0.05, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Diclorometano", "operator": "lte", "max": 0.02, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Ácido edético (EDTA)", "operator": "lte", "max": 0.6, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Etilbenceno", "operator": "lte", "max": 0.3, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Hexaclorobutadieno", "operator": "lte", "max": 0.0006, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Ácido nitrilotriacético", "operator": "lte", "max": 0.2, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Estireno", "operator": "lte", "max": 0.02, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Tolueno", "operator": "lte", "max": 0.7, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Xileno", "operator": "lte", "max": 0.5, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Atrazina", "operator": "lte", "max": 0.002, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Carbofurano", "operator": "lte", "max": 0.007, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Clorotoluron", "operator": "lte", "max": 0.03, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Cianazina", "operator": "lte", "max": 0.0006, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "2,4-DB", "operator": "lte", "max": 0.09, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "1,2-Dibromo-3-cloropropano", "operator": "lte", "max": 0.001, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "1,2-Dibromoetano", "operator": "lte", "max": 0.0004, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "1,2-Dicloropropano (1,2-DCP)", "operator": "lte", "max": 0.04, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "1,3-Dicloropropeno", "operator": "lte", "max": 0.02, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Dicloroprop", "operator": "lte", "max": 0.1, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Dimetato", "operator": "lte", "max": 0.006, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Fenoprop", "operator": "lte", "max": 0.009, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Isoproturon", "operator": "lte", "max": 0.009, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "MCPA", "operator": "lte", "max": 0.002, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Mecoprop", "operator": "lte", "max": 0.01, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Metolacloro", "operator": "lte", "max": 0.01, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Molinato", "operator": "lte", "max": 0.006, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Pendimetalina", "operator": "lte", "max": 0.02, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Simazina", "operator": "lte", "max": 0.002, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "2,4,5-T", "operator": "lte", "max": 0.009, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Terbutilazina", "operator": "lte", "max": 0.007, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Trifluralina", "operator": "lte", "max": 0.02, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Cloropirifos", "operator": "lte", "max": 0.03, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Piriproxifeno", "operator": "lte", "max": 0.3, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Microcistina-LR", "operator": "lte", "max": 0.001, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Bromato", "operator": "lte", "max": 0.01, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Bromodiclorometano", "operator": "lte", "max": 0.06, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Bromoformo", "operator": "lte", "max": 0.1, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Hidrato de cloral (tricloroacetaldehído)", "operator": "lte", "max": 0.01, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Cloroformo", "operator": "lte", "max": 0.2, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Cloruro de cianógeno (como CN)", "operator": "lte", "max": 0.07, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Dibromoacetonitrilo", "operator": "lte", "max": 0.1, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Dibromoclorometano", "operator": "lte", "max": 0.05, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Dicloroacetato", "operator": "lte", "max": 0.02, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Dicloroacetonitrilo", "operator": "lte", "max": 0.9, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Formaldehído", "operator": "lte", "max": 0.02, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Monocloroacetato", "operator": "lte", "max": 0.2, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "Tricloroacetato", "operator": "lte", "max": 0.2, "unit": "mg/L", "annex": "Anexo III"},
+                {"parameter": "2,4,6-Triclorofenol", "operator": "lte", "max": 0.2, "unit": "mg/L", "annex": "Anexo III"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "DS031-IV",
+      "name": "Anexo IV: Parámetros radiactivos",
+      "description": "Límites máximos permisibles de parámetros radiactivos.",
+      "subcategories": [
+        {
+          "code": "DS031-IV-01",
+          "name": "Control radiactivo",
+          "description": "Anexo IV del D.S. N.° 031-2010-SA.",
+          "groups": [
+            {
+              "name": "Radiactivos",
+              "parameter_type": "Radiactivo",
+              "limits": [
+                {"parameter": "Dosis de referencia total", "operator": "lte", "max": 0.1, "unit": "mSv/año", "annex": "Anexo IV", "notes": "Nota 1: si la actividad global α > 0,5 Bq/L o β > 1 Bq/L, determinar radionúclidos y calcular la dosis de referencia total."},
+                {"parameter": "Actividad global α", "operator": "lte", "max": 0.5, "unit": "Bq/L", "annex": "Anexo IV"},
+                {"parameter": "Actividad global β", "operator": "lte", "max": 1.0, "unit": "Bq/L", "annex": "Anexo IV"}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
